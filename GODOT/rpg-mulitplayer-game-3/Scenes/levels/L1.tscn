@@ -4,6 +4,7 @@
 [ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_qeeov"]
 [ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="2_qeh5t"]
 [ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/finish.tscn" id="2_qg11s"]
+[ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="5_mi0q8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_qeeov"]
 sky_top_color = Color(0.47616583, 0.73015416, 0.91239834, 1)
@@ -120,11 +121,11 @@ use_collision = true
 polygon = PackedVector2Array(-5.012964, -1.3023744, -5.049942, 0.98624825, 1, 1)
 depth = 5.0
 
-[node name="Node3D" parent="." unique_id=1091909090 instance=ExtResource("2_qg11s")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3322096, 4.4061522, -5.507377)
-
 [node name="StartPoint" type="Node3D" parent="." unique_id=445142867]
 transform = Transform3D(0.25881907, 0, 0.9659258, 0, 1, 0, -0.9659258, 0, 0.25881907, 5.538071, -1.9073486e-06, 3.6485095)
+
+[node name="FinishPlate" parent="StartPoint" unique_id=1091909090 instance=ExtResource("2_qg11s")]
+transform = Transform3D(0.25881907, 0, -0.9659258, 0, 1, 0, 0.9659258, 0, 0.25881907, 9.049445, 4.406154, -1.6026392)
 
 [node name="Fog" type="Node3D" parent="." unique_id=623430458]
 
@@ -223,3 +224,5 @@ mesh = SubResource("PlaneMesh_mi0q8")
 [node name="MeshInstance3D24" type="MeshInstance3D" parent="Fog" unique_id=282563300]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -108.43428, 0)
 mesh = SubResource("PlaneMesh_mi0q8")
+
+[node name="CanvasLayer" parent="." unique_id=759664706 instance=ExtResource("5_mi0q8")]
