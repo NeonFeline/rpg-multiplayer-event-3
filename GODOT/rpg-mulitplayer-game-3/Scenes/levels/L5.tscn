@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Player.tscn" id="4_g6pu1"]
 [ext_resource type="PackedScene" uid="uid://dj22133s110g3" path="res://Scenes/bouncy_floor.tscn" id="6_wefic"]
 [ext_resource type="PackedScene" uid="uid://bxpmnm3gphkan" path="res://Scenes/lock_door.tscn" id="7_7wtqk"]
+[ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="8_730cq"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_egfnm"]
 sky_top_color = Color(0.47616583, 0.73015416, 0.91239834, 1)
@@ -441,6 +442,8 @@ size = Vector3(3, 1, 3)
 
 [node name="FinishPlate2" parent="." unique_id=1927932192 instance=ExtResource("3_730cq")]
 transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -40.03219, 2.1909897, -2.6298275)
+
+[node name="CanvasLayer" parent="." unique_id=759664706 instance=ExtResource("8_730cq")]
 
 [editable path="BouncyFloor2"]
 [editable path="LockDoor"]

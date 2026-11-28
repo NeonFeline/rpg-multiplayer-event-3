@@ -3,6 +3,7 @@
 [ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_2byp2"]
 [ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="2_b8p4c"]
 [ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/finish.tscn" id="3_an8ho"]
+[ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="3_b8p4c"]
 [ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Player.tscn" id="4_50uls"]
 [ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/stationary_body.tscn" id="5_c5anb"]
 
@@ -167,6 +168,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.190962, -0.15427828, -2.0
 material_override = ExtResource("2_b8p4c")
 use_collision = true
 size = Vector3(1.5, 1.5, 1.5)
+
+[node name="CanvasLayer" parent="." unique_id=759664706 instance=ExtResource("3_b8p4c")]
 
 [node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=895513321]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.403704, -3.940875, -2.089656)
@@ -338,3 +341,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.691177, -5.899878, 2.5744
 
 [node name="FinishPlate5" parent="." unique_id=2107880964 instance=ExtResource("3_an8ho")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44.681435, -5.899878, 0.8189832)
+
+[node name="CanvasLayer2" parent="." unique_id=1828698757 instance=ExtResource("3_b8p4c")]

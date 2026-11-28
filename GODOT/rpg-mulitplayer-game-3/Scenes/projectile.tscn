@@ -18,6 +18,8 @@ radius = 0.51
 [node name="ProjectileBall" type="RigidBody3D" unique_id=1222932448 node_paths=PackedStringArray("player_col", "player_timer", "player_first_timer", "ball_col")]
 mass = 0.1
 physics_material_override = ExtResource("1_tl4hk")
+contact_monitor = true
+max_contacts_reported = 10
 script = ExtResource("1_yr2qt")
 player_col = NodePath("player_collision")
 player_timer = NodePath("player_collision/PlayerCollisionTimer")
