@@ -20,6 +20,9 @@ viewport_path = NodePath("Screen/BallerGame")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hlxrk"]
 resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_5qidj")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_5qidj")
 
 [sub_resource type="QuadMesh" id="QuadMesh_wytah"]
 resource_local_to_scene = true
@@ -30,6 +33,9 @@ material = SubResource("StandardMaterial3D_hlxrk")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_06ef1"]
 resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_b102q")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_b102q")
 
 [sub_resource type="QuadMesh" id="QuadMesh_dvvke"]
 resource_local_to_scene = true
@@ -40,6 +46,8 @@ material = SubResource("StandardMaterial3D_06ef1")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n2p7l"]
 resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_dpbhl")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_dpbhl")
 
 [sub_resource type="QuadMesh" id="QuadMesh_0tdxp"]
 resource_local_to_scene = true
@@ -50,6 +58,8 @@ material = SubResource("StandardMaterial3D_n2p7l")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6feye"]
 resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_lrk4t")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_lrk4t")
 
 [sub_resource type="QuadMesh" id="QuadMesh_khjn2"]
 resource_local_to_scene = true
