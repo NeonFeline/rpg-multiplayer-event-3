@@ -1,11 +1,12 @@
-[gd_scene format=3 uid="uid://cpc4hswyseq55"]
+[gd_scene format=3 uid="uid://bym3gl1ijd8e6"]
 
-[ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_41eeo"]
-[ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="2_0aho4"]
-[ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/finish.tscn" id="3_kh7ab"]
-[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Player.tscn" id="4_ajepc"]
-[ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/stationary_body.tscn" id="5_w7kx3"]
-[ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="6_0aho4"]
+[ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_l7krm"]
+[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/Player.tscn" id="2_y4n2l"]
+[ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/Baller/finish.tscn" id="3_egfnm"]
+[ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/Baller/stationary_body.tscn" id="4_y4n2l"]
+[ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="5_egfnm"]
+[ext_resource type="PackedScene" uid="uid://dj22133s110g3" path="res://Scenes/Baller/bouncy_floor.tscn" id="6_4tmid"]
+[ext_resource type="PackedScene" uid="uid://bxpmnm3gphkan" path="res://Scenes/Baller/lock_door.tscn" id="7_i334n"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_egfnm"]
 sky_top_color = Color(0.47616583, 0.73015416, 0.91239834, 1)
@@ -30,25 +31,22 @@ albedo_color = Color(0.29411766, 0.2627451, 0.3764706, 0.039215688)
 material = SubResource("StandardMaterial3D_41eeo")
 size = Vector2(500, 500)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_i334n"]
+size = Vector3(1, 3, 1)
+
 [node name="Node3D" type="Node3D" unique_id=1915225713]
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2140035972]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -53, 4.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 0.5)
 use_collision = true
-size = Vector3(15, 107, 6)
-material = ExtResource("1_41eeo")
+size = Vector3(18, 1, 14)
+material = ExtResource("1_l7krm")
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1521852422]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -53, 11.5)
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=655803235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.627918, -52.900146, 0.5)
 use_collision = true
-size = Vector3(5, 107, 8)
-material = ExtResource("1_41eeo")
-
-[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1645971888]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, 13.5)
-use_collision = true
-size = Vector3(5, 2, 4)
-material = ExtResource("1_41eeo")
+size = Vector3(15, 106.80029, 14)
+material = ExtResource("1_l7krm")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=893094330]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
@@ -56,32 +54,21 @@ light_color = Color(0.978535, 0.9398177, 0.8613612, 1)
 shadow_enabled = true
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1209843902]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.177424, 1, 2.7313635)
-material_override = ExtResource("2_0aho4")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.79675, 1, 5.0355034)
+material_override = ExtResource("5_egfnm")
 use_collision = true
 
-[node name="CSGBox3D15" type="CSGBox3D" parent="." unique_id=2067626130]
-transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -4.971304, 1, 6.334743)
-material_override = ExtResource("2_0aho4")
-use_collision = true
+[node name="FinishPlate" parent="." unique_id=1091909090 instance=ExtResource("3_egfnm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3241687, 0.5999998, 3.727396)
 
-[node name="CSGBox3D14" type="CSGBox3D" parent="." unique_id=83894115]
-transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 5.88169, 1.5, 3.3811285)
-material_override = ExtResource("2_0aho4")
-use_collision = true
-size = Vector3(2, 2, 2)
+[node name="CharacterBody3D" parent="." unique_id=37705661 instance=ExtResource("2_y4n2l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8579898, 0.49999976, -0.78960663)
 
-[node name="CharacterBody3D" parent="." unique_id=37705661 instance=ExtResource("4_ajepc")]
-transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, -2.7396922, 0.49999976, 3.907816)
-
-[node name="StationaryBall" parent="." unique_id=546424361 instance=ExtResource("5_w7kx3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.498, 24.842)
-
-[node name="StationaryBall2" parent="." unique_id=1445311428 instance=ExtResource("5_w7kx3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.998, 2.498, 24.842)
+[node name="StationaryBall" parent="." unique_id=546424361 instance=ExtResource("4_y4n2l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.683, 0.5, -3.741)
 
 [node name="StartPoint" type="Node3D" parent="." unique_id=460402319]
-transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, -2.7383776, 0.9633653, 3.8858886)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9633653, 0)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=833688673]
 environment = SubResource("Environment_4tmid")
@@ -184,72 +171,32 @@ mesh = SubResource("PlaneMesh_4tmid")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -108.43428, 0)
 mesh = SubResource("PlaneMesh_4tmid")
 
-[node name="FinishPlate" parent="Fog" unique_id=1091909090 instance=ExtResource("3_kh7ab")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.898065, 4.9232426, 26.282951)
+[node name="BouncyFloor" parent="." unique_id=1675743038 instance=ExtResource("6_4tmid")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
 
-[node name="CSGPolygon3D" type="CSGPolygon3D" parent="." unique_id=1377347662]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.5, 0.5, 11.5)
-material_override = ExtResource("1_41eeo")
-use_collision = true
-polygon = PackedVector2Array(4, 0, 0, 2, 0, 0)
-depth = 5.0
+[node name="BouncyFloor2" parent="." unique_id=426748402 instance=ExtResource("6_4tmid")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 2)
 
-[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=2037722929]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 4.992825, -51, 28.833332)
-use_collision = true
-size = Vector3(5, 107, 8)
-material = ExtResource("1_41eeo")
+[node name="CollisionShape3D" parent="BouncyFloor2" index="0" unique_id=278673089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_i334n")
 
-[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=886953907]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -1.007175, -51, 30.333332)
-use_collision = true
-size = Vector3(7, 107, 5)
-material = ExtResource("1_41eeo")
+[node name="CSGBox3D" parent="BouncyFloor2" index="1" unique_id=1738417593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+size = Vector3(1, 3, 1)
 
-[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=188866352]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6.007175, -50, 28.833332)
-use_collision = true
-size = Vector3(3, 109, 8)
-material = ExtResource("1_41eeo")
+[node name="LockDoor" parent="." unique_id=825964210 instance=ExtResource("7_i334n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.850325, 2.5000057, -3.2858143)
 
-[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=850863826]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -6.0071745, 6, 24.87386)
-material_override = ExtResource("2_0aho4")
-use_collision = true
-size = Vector3(3, 3, 0.08105469)
-material = ExtResource("1_41eeo")
+[node name="Button1" parent="LockDoor/Buttons" parent_id_path=PackedInt32Array(825964210, 896808931) index="0" unique_id=2073577886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.9111192, 3)
 
-[node name="CSGBox3D13" type="CSGBox3D" parent="." unique_id=1890604604]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5.9255705, 4.661621, 26.313705)
-use_collision = true
-size = Vector3(1.7757568, 0.3232422, 1.836792)
-material = ExtResource("1_41eeo")
+[node name="Button2" parent="LockDoor/Buttons" parent_id_path=PackedInt32Array(825964210, 896808931) index="1" unique_id=387896669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.9111192, 6)
 
-[node name="CSGBox3D12" type="CSGBox3D" parent="." unique_id=1567999866]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -7.430942, 6, 28.833332)
-material_override = ExtResource("2_0aho4")
-use_collision = true
-size = Vector3(0.15246582, 3, 8)
-material = ExtResource("1_41eeo")
+[node name="Button3" parent="LockDoor/Buttons" parent_id_path=PackedInt32Array(825964210, 896808931) index="2" unique_id=877702837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.9111192, 9)
 
-[node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=624801892]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -4.570163, 6, 26.333332)
-material_override = ExtResource("2_0aho4")
-use_collision = true
-size = Vector3(0.12597656, 3, 3)
-material = ExtResource("1_41eeo")
-
-[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=725597717]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -3.0071754, 3.5, 30.333332)
-use_collision = true
-size = Vector3(3, 2, 5)
-material = ExtResource("1_41eeo")
-
-[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="." unique_id=1524794326]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.507175, 2.5, 32.833332)
-material_override = ExtResource("1_41eeo")
-use_collision = true
-polygon = PackedVector2Array(4, 0, 0, 2, 0, 0)
-depth = 5.0
-
-[node name="CanvasLayer" parent="." unique_id=759664706 instance=ExtResource("6_0aho4")]
+[editable path="BouncyFloor"]
+[editable path="BouncyFloor2"]
+[editable path="LockDoor"]
