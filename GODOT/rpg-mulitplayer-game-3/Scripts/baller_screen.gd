@@ -33,4 +33,4 @@ func _ready():
 
 	await tween.finished
 
-	GlobalVars.next_level()
+	find_parent("BallerGame").next_level()

@@ -11,13 +11,9 @@ config_version=5
 [application]
 
 config/name="rpg mulitplayer game 3"
-run/main_scene="uid://kdny16e80a1x"
+run/main_scene="uid://buplc4610d787"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
-
-[autoload]
-
-GlobalVars="*uid://e7gtg1se66fr"
 
 [display]
 

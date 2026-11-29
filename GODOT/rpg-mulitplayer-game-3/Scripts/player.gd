@@ -38,7 +38,7 @@ func _unhandled_input(event):
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	
-	level_ui.text = "Level: " +str(GlobalVars.get_level())
+	level_ui.text = "Level: " +str(find_parent("BallerGame").get_level())
 	
 	if not is_on_floor():
 		velocity += gravity * delta
@@ -53,7 +53,7 @@ func _physics_process(delta: float) -> void:
 		_shoot()
 	
 	if Input.is_action_just_pressed("reset"):
-		GlobalVars.reload_level()
+		find_parent("BallerGame").reload_level()
 	
 	if Input.is_action_just_pressed("clip"):
 		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
