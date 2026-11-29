@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_oy506"]
 [ext_resource type="PackedScene" uid="uid://b262npywhk0h0" path="res://Scenes/player.tscn" id="2_k1whg"]
+[ext_resource type="PackedScene" uid="uid://dj6tronbjeo3i" path="res://Scenes/arcade.tscn" id="3_ugu88"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_k1whg"]
 
@@ -50,3 +51,29 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.79734)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=723348381]
 environment = SubResource("Environment_k1whg")
+
+[node name="Arcade" parent="." unique_id=1615240521 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3977485, 0, -11.107176)
+
+[node name="Arcade2" parent="." unique_id=1591529630 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.629334, 0, -11.107176)
+
+[node name="Label3D" parent="Arcade2/Box" parent_id_path=PackedInt32Array(1591529630, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Arcade3" parent="." unique_id=1065503730 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2152689, 0, -11.107176)
+
+[node name="Label3D" parent="Arcade3/Box" parent_id_path=PackedInt32Array(1065503730, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Arcade4" parent="." unique_id=1122663069 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4738226, 0, -11.107176)
+
+[node name="Label3D" parent="Arcade4/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[editable path="Arcade"]
+[editable path="Arcade2"]
+[editable path="Arcade3"]
+[editable path="Arcade4"]
