@@ -1,5 +1,5 @@
 extends CharacterBody3D
-	
+
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var gravity:Vector3 = Vector3(0,-12,0)
@@ -7,6 +7,10 @@ var SENSITIVITY:float = 1
 
 @export var head:Node3D
 @export var camera:Camera3D
+
+@export_group("Interact")
+@export var interactRaycast: RayCast3D
+@export var interactLabel: Label
 
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
@@ -19,6 +23,10 @@ func _unhandled_input(event):
 		camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-60), deg_to_rad(75))
 
 func _physics_process(delta: float) -> void:
+	move(delta)
+	checkInteracting(delta)
+	
+func move(delta: float):
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += gravity * delta
@@ -46,3 +54,11 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 	
 	move_and_slide()
+
+func checkInteracting(delta: float):
+	var targetAlpha: float = 0
+	var interactCollider = interactRaycast.get_collider()
+	if interactCollider != null and interactCollider is Arcade:
+		targetAlpha = 1
+	var currentAlpha: float = move_toward(interactLabel.modulate.a, targetAlpha, delta / 0.2)
+	interactLabel.modulate = Color(1, 1, 1, currentAlpha)

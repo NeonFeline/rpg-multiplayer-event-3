@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dj6tronbjeo3i"]
 
+[ext_resource type="Script" uid="uid://bp2g85tftwm0l" path="res://Scripts/arcade.gd" id="1_3h0sf"]
 [ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_3ufcg"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_3ufcg"]
@@ -12,7 +13,11 @@ albedo_texture = SubResource("ViewportTexture_3ufcg")
 resource_local_to_scene = true
 material = SubResource("StandardMaterial3D_3ufcg")
 
-[node name="Arcade" type="Node3D" unique_id=1615240521]
+[sub_resource type="BoxShape3D" id="BoxShape3D_3h0sf"]
+size = Vector3(1, 2.2973633, 1.3304443)
+
+[node name="Arcade" type="StaticBody3D" unique_id=1844994167]
+script = ExtResource("1_3h0sf")
 
 [node name="Box" parent="." unique_id=1591399288 instance=ExtResource("1_3ufcg")]
 transform = Transform3D(0.8506501, 0, 0, 0, 1.1332172, 0.14407967, 0, -0.32894903, 0.3446869, 0.0036351085, 1.4206083, -0.6279993)
@@ -46,3 +51,7 @@ transform = Transform3D(0.795, 0, 0, 0, 1.2, 0, 0, 0, 1, 0.0036351085, 0.5523140
 [node name="Screen" type="MeshInstance3D" parent="." unique_id=14534935]
 transform = Transform3D(0.7, 0, 0, 0, 0.6701166, 0.20234562, 0, -0.20234562, 0.6701166, 0, 1.4805053, -0.4379988)
 mesh = SubResource("QuadMesh_3ufcg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1830967097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.923584, -0.31402588)
+shape = SubResource("BoxShape3D_3h0sf")
