@@ -12,4 +12,4 @@ func _process(delta: float) -> void:
 	pass
 
 func _play_pressed():
-	GlobalVars.next_level()
+	find_parent("BallerGame").next_level()

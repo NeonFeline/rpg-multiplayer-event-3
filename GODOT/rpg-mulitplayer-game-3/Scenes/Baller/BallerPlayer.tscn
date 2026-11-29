@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://i8fivsvk0s5g"]
 
-[ext_resource type="Script" uid="uid://ct2rb57h3hrlm" path="res://Scripts/player.gd" id="1_rpqav"]
-[ext_resource type="PackedScene" uid="uid://bolavq2ip0m46" path="res://Scenes/projectile.tscn" id="2_gntrk"]
+[ext_resource type="Script" uid="uid://s141loifwyx2" path="res://Scripts/baller_player.gd" id="1_rpqav"]
+[ext_resource type="PackedScene" uid="uid://bolavq2ip0m46" path="res://Scenes/Baller/projectile.tscn" id="2_gntrk"]
 [ext_resource type="Material" uid="uid://cubwq2nluomdi" path="res://Assets/yellow_material.tres" id="3_5ixxa"]
 [ext_resource type="AudioStream" uid="uid://nw2umjq4ek23" path="res://Sounds/Roblox_oof_sound_effect.mp3" id="4_dewec"]
 

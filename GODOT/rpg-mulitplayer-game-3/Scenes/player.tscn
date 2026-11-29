@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://b262npywhk0h0"]
+
+[ext_resource type="Script" uid="uid://ct2rb57h3hrlm" path="res://Scripts/player.gd" id="1_fgilr"]
+[ext_resource type="Material" uid="uid://cubwq2nluomdi" path="res://Assets/yellow_material.tres" id="3_feqbl"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qbkls"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_rpqav"]
+
+[node name="Player" type="CharacterBody3D" unique_id=37705661 node_paths=PackedStringArray("head", "cameraHolder", "camera", "interactRaycast", "interactLabel")]
+script = ExtResource("1_fgilr")
+head = NodePath("Head")
+cameraHolder = NodePath("Head/CameraHolder")
+camera = NodePath("Head/CameraHolder/Camera3D")
+interactRaycast = NodePath("Head/CameraHolder/Camera3D/RayCast3D")
+interactLabel = NodePath("CanvasLayer/Control/Label")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1344355733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_qbkls")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1862481592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+material_override = ExtResource("3_feqbl")
+mesh = SubResource("CapsuleMesh_rpqav")
+
+[node name="Head" type="Node3D" parent="." unique_id=769739940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="CameraHolder" type="Node3D" parent="Head" unique_id=1184344677]
+
+[node name="Camera3D" type="Camera3D" parent="Head/CameraHolder" unique_id=491000057]
+
+[node name="RayCast3D" type="RayCast3D" parent="Head/CameraHolder/Camera3D" unique_id=2067285035]
+target_position = Vector3(0, 0, -3)
+hit_back_faces = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1925956321]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1381679210]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1391003870]
+layout_mode = 0
+offset_left = -26.0
+offset_top = 30.0
+offset_right = 30.0
+offset_bottom = 53.0
+pivot_offset = Vector2(28, 11)
+text = "[E] Play"

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dj6tronbjeo3i"]
+
+[ext_resource type="Script" uid="uid://bp2g85tftwm0l" path="res://Scripts/arcade.gd" id="1_3h0sf"]
+[ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_3ufcg"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_3ufcg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ufcg"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_3ufcg")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_3ufcg")
+
+[sub_resource type="QuadMesh" id="QuadMesh_3ufcg"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_3ufcg")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3h0sf"]
+size = Vector3(1, 2.2973633, 1.3304443)
+
+[node name="Arcade" type="StaticBody3D" unique_id=1844994167 node_paths=PackedStringArray("screenQuad", "cameraPosition")]
+script = ExtResource("1_3h0sf")
+screenQuad = NodePath("Screen")
+cameraPosition = NodePath("CameraPosition")
+lookAtAnimationDuration = 0.5
+
+[node name="Box" parent="." unique_id=1591399288 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.8506501, 0, 0, 0, 1.1332172, 0.14407967, 0, -0.32894903, 0.3446869, 0.0036351085, 1.4206083, -0.6279993)
+
+[node name="Label3D" type="Label3D" parent="Box" unique_id=1377765148]
+transform = Transform3D(1, 0, 0, 0, 1, -4.4703484e-08, 0, 1.1920929e-07, 1.0000001, 0, 0.39229435, 0.5036478)
+text = "Baller"
+font_size = 42
+
+[node name="Box2" parent="." unique_id=56543312 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.063599996, 0, 0, 0, 0.066, 0, 0, 0, 0.06, -0.20102495, 1.1784731, 0.0610857)
+
+[node name="Box3" parent="." unique_id=353098437 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.063599996, 0, 0, 0, 0.066, 0, 0, 0, 0.06, -0.1270451, 1.1784731, 0.15438938)
+
+[node name="Box4" parent="." unique_id=510180310 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.063599996, 0, 0, 0, 0.066, 0, 0, 0, 0.06, -0.2768373, 1.1784731, 0.15353298)
+
+[node name="Box5" parent="." unique_id=1290874529 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.063599996, 0, 0, 0, 0.066, 0, 0, 0, 0.06, -0.20543456, 1.1784731, 0.23223019)
+
+[node name="Box6" parent="." unique_id=556434105 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.063599996, 0, 0, 0, 0.066, 0, 0, 0, 0.06, 0.2312774, 1.358435, 0.087361336)
+
+[node name="Box7" parent="." unique_id=1816131597 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.031799998, 0, 0, 0, 0.234, 0, 0, 0, 0.02, 0.2312774, 1.2185936, 0.087361336)
+
+[node name="Box8" parent="." unique_id=1686829464 instance=ExtResource("1_3ufcg")]
+transform = Transform3D(0.795, 0, 0, 0, 1.2, 0, 0, 0, 1, 0.0036351085, 0.55231404, -0.16785526)
+
+[node name="Screen" type="MeshInstance3D" parent="." unique_id=14534935]
+transform = Transform3D(0.7, 0, 0, 0, 0.6701166, 0.20234562, 0, -0.20234562, 0.6701166, 0, 1.4805053, -0.4379988)
+mesh = SubResource("QuadMesh_3ufcg")
+
+[node name="CameraPosition" type="Node3D" parent="." unique_id=384260628]
+transform = Transform3D(1, 0, 0, 0, 0.9573094, 0.28906518, 0, -0.28906518, 0.9573094, 0, 1.6203252, 0.025048196)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1830967097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.923584, -0.31402588)
+shape = SubResource("BoxShape3D_3h0sf")

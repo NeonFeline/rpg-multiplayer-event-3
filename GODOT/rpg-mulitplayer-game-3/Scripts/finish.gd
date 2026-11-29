@@ -36,4 +36,4 @@ func _entered(body:Node3D):
 		# nie wiem co zrobić aby wyskoczył obrazek i zaniknął XD
 		# get_tree().change_scene_to_file("res://Scenes/levels/baller_screen.tscn")
 
-		GlobalVars.next_level()
+		find_parent("BallerGame").next_level()

@@ -2,9 +2,9 @@
 
 [ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_41eeo"]
 [ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="2_0aho4"]
-[ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/finish.tscn" id="3_kh7ab"]
-[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Player.tscn" id="4_ajepc"]
-[ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/stationary_body.tscn" id="5_w7kx3"]
+[ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/Baller/finish.tscn" id="3_kh7ab"]
+[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/BallerPlayer.tscn" id="4_ajepc"]
+[ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/Baller/stationary_body.tscn" id="5_w7kx3"]
 [ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="6_0aho4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_egfnm"]
