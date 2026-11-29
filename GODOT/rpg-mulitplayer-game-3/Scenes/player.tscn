@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b262npywhk0h0"]
 
-[ext_resource type="Script" uid="uid://ct2rb57h3hrlm" path="res://Scripts/baller_player.gd" id="1_fgilr"]
+[ext_resource type="Script" uid="uid://ct2rb57h3hrlm" path="res://Scripts/player.gd" id="1_fgilr"]
 [ext_resource type="Material" uid="uid://cubwq2nluomdi" path="res://Assets/yellow_material.tres" id="3_feqbl"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qbkls"]
