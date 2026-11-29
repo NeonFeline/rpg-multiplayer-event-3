@@ -1,3 +1,4 @@
+class_name Player
 extends CharacterBody3D
 
 const SPEED = 5.0
@@ -11,8 +12,6 @@ var SENSITIVITY:float = 1
 @export_group("Interact")
 @export var interactRaycast: RayCast3D
 @export var interactLabel: Label
-
-var isInArcade := false
 
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
@@ -63,7 +62,9 @@ func checkInteracting(delta: float):
 	if interactCollider != null:
 		alpha = 1.0
 		if Input.is_action_just_pressed("interact"):
-			interactCollider.start_arcade()
+			interactCollider.startArcade(self)
+			interactLabel.modulate = Color(1, 1, 1, 0)
+			alpha = 0.0
 	
 	interactLabel.modulate = Color(1, 1, 1, move_toward(
 		interactLabel.modulate.a,

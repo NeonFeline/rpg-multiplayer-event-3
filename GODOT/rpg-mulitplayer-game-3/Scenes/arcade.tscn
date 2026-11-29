@@ -16,8 +16,9 @@ material = SubResource("StandardMaterial3D_3ufcg")
 [sub_resource type="BoxShape3D" id="BoxShape3D_3h0sf"]
 size = Vector3(1, 2.2973633, 1.3304443)
 
-[node name="Arcade" type="StaticBody3D" unique_id=1844994167]
+[node name="Arcade" type="StaticBody3D" unique_id=1844994167 node_paths=PackedStringArray("screenQuad")]
 script = ExtResource("1_3h0sf")
+screenQuad = NodePath("Screen")
 
 [node name="Box" parent="." unique_id=1591399288 instance=ExtResource("1_3ufcg")]
 transform = Transform3D(0.8506501, 0, 0, 0, 1.1332172, 0.14407967, 0, -0.32894903, 0.3446869, 0.0036351085, 1.4206083, -0.6279993)
