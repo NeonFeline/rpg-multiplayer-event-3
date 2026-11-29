@@ -2,6 +2,16 @@
 
 [ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_3ufcg"]
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_3ufcg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ufcg"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_3ufcg")
+
+[sub_resource type="QuadMesh" id="QuadMesh_3ufcg"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_3ufcg")
+
 [node name="Arcade" type="Node3D" unique_id=1615240521]
 
 [node name="Box" parent="." unique_id=1591399288 instance=ExtResource("1_3ufcg")]
@@ -32,3 +42,7 @@ transform = Transform3D(0.031799998, 0, 0, 0, 0.234, 0, 0, 0, 0.02, 0.2312774, 1
 
 [node name="Box8" parent="." unique_id=1686829464 instance=ExtResource("1_3ufcg")]
 transform = Transform3D(0.795, 0, 0, 0, 1.2, 0, 0, 0, 1, 0.0036351085, 0.55231404, -0.16785526)
+
+[node name="Screen" type="MeshInstance3D" parent="." unique_id=14534935]
+transform = Transform3D(0.7, 0, 0, 0, 0.6701166, 0.20234562, 0, -0.20234562, 0.6701166, 0, 1.4805053, -0.4379988)
+mesh = SubResource("QuadMesh_3ufcg")

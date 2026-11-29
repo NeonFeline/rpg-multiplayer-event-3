@@ -1,4 +1,4 @@
-extends Node
+extends SubViewport
 
 @export var Levels: Array[PackedScene]
 var level_finished:bool = false

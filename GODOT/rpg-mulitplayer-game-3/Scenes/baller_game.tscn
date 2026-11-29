@@ -10,7 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://d2rxa3vy66irm" path="res://Scenes/Baller/levels/L5.tscn" id="6_18wb2"]
 [ext_resource type="PackedScene" uid="uid://rymjpxoptp7j" path="res://Scenes/Baller/end_screen_menu.tscn" id="7_s0y0i"]
 
-[node name="BallerGame" type="Node3D" unique_id=1222452096]
+[node name="BallerGame" type="SubViewport" unique_id=1868850384]
+size = Vector2i(1938, 1012)
 script = ExtResource("1_og5y5")
 Levels = Array[PackedScene]([ExtResource("2_usap8"), ExtResource("2_m124g"), ExtResource("3_usap8"), ExtResource("4_8sv6j"), ExtResource("5_htc0e"), ExtResource("6_18wb2"), ExtResource("7_s0y0i")])
 

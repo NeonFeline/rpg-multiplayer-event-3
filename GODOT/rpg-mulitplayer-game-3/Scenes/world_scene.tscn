@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_oy506"]
 [ext_resource type="PackedScene" uid="uid://b262npywhk0h0" path="res://Scenes/player.tscn" id="2_k1whg"]
 [ext_resource type="PackedScene" uid="uid://dj6tronbjeo3i" path="res://Scenes/arcade.tscn" id="3_ugu88"]
+[ext_resource type="PackedScene" uid="uid://buplc4610d787" path="res://Scenes/baller_game.tscn" id="4_5qidj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_k1whg"]
 
@@ -12,6 +13,47 @@ sky_material = SubResource("ProceduralSkyMaterial_k1whg")
 [sub_resource type="Environment" id="Environment_k1whg"]
 background_mode = 2
 sky = SubResource("Sky_ugu88")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_5qidj"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hlxrk"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_5qidj")
+
+[sub_resource type="QuadMesh" id="QuadMesh_wytah"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_hlxrk")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_b102q"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_06ef1"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_b102q")
+
+[sub_resource type="QuadMesh" id="QuadMesh_dvvke"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_06ef1")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_dpbhl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n2p7l"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_dpbhl")
+
+[sub_resource type="QuadMesh" id="QuadMesh_0tdxp"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_n2p7l")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_lrk4t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6feye"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_lrk4t")
+
+[sub_resource type="QuadMesh" id="QuadMesh_khjn2"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_6feye")
 
 [node name="WorldScene" type="Node" unique_id=395619183]
 
@@ -52,28 +94,42 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.79734)
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=723348381]
 environment = SubResource("Environment_k1whg")
 
-[node name="Arcade" parent="." unique_id=1615240521 instance=ExtResource("3_ugu88")]
+[node name="BallerArcade" parent="." unique_id=1615240521 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3977485, 0, -11.107176)
 
-[node name="Arcade2" parent="." unique_id=1591529630 instance=ExtResource("3_ugu88")]
+[node name="Screen" parent="BallerArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_wytah")
+
+[node name="BallerGame" parent="BallerArcade/Screen" index="0" unique_id=1868850384 instance=ExtResource("4_5qidj")]
+
+[node name="BluechArcade" parent="." unique_id=1591529630 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.629334, 0, -11.107176)
 
-[node name="Label3D" parent="Arcade2/Box" parent_id_path=PackedInt32Array(1591529630, 1591399288) index="2" unique_id=1377765148]
+[node name="Label3D" parent="BluechArcade/Box" parent_id_path=PackedInt32Array(1591529630, 1591399288) index="2" unique_id=1377765148]
 text = "Bulech"
 
-[node name="Arcade3" parent="." unique_id=1065503730 instance=ExtResource("3_ugu88")]
+[node name="Screen" parent="BluechArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_dvvke")
+
+[node name="KiteSliderArcade" parent="." unique_id=1065503730 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2152689, 0, -11.107176)
 
-[node name="Label3D" parent="Arcade3/Box" parent_id_path=PackedInt32Array(1065503730, 1591399288) index="2" unique_id=1377765148]
+[node name="Label3D" parent="KiteSliderArcade/Box" parent_id_path=PackedInt32Array(1065503730, 1591399288) index="2" unique_id=1377765148]
 text = "Kite Slider"
 
-[node name="Arcade4" parent="." unique_id=1122663069 instance=ExtResource("3_ugu88")]
+[node name="Screen" parent="KiteSliderArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_0tdxp")
+
+[node name="GTA67Arcade" parent="." unique_id=1122663069 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4738226, 0, -11.107176)
 
-[node name="Label3D" parent="Arcade4/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
+[node name="Label3D" parent="GTA67Arcade/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
 
-[editable path="Arcade"]
-[editable path="Arcade2"]
-[editable path="Arcade3"]
-[editable path="Arcade4"]
+[node name="Screen" parent="GTA67Arcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_khjn2")
+
+[editable path="BallerArcade"]
+[editable path="BluechArcade"]
+[editable path="KiteSliderArcade"]
+[editable path="GTA67Arcade"]
