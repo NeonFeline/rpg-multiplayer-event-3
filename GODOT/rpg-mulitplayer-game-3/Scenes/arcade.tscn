@@ -16,9 +16,11 @@ material = SubResource("StandardMaterial3D_3ufcg")
 [sub_resource type="BoxShape3D" id="BoxShape3D_3h0sf"]
 size = Vector3(1, 2.2973633, 1.3304443)
 
-[node name="Arcade" type="StaticBody3D" unique_id=1844994167 node_paths=PackedStringArray("screenQuad")]
+[node name="Arcade" type="StaticBody3D" unique_id=1844994167 node_paths=PackedStringArray("screenQuad", "cameraPosition")]
 script = ExtResource("1_3h0sf")
 screenQuad = NodePath("Screen")
+cameraPosition = NodePath("CameraPosition")
+lookAtAnimationDuration = 0.5
 
 [node name="Box" parent="." unique_id=1591399288 instance=ExtResource("1_3ufcg")]
 transform = Transform3D(0.8506501, 0, 0, 0, 1.1332172, 0.14407967, 0, -0.32894903, 0.3446869, 0.0036351085, 1.4206083, -0.6279993)
@@ -52,6 +54,9 @@ transform = Transform3D(0.795, 0, 0, 0, 1.2, 0, 0, 0, 1, 0.0036351085, 0.5523140
 [node name="Screen" type="MeshInstance3D" parent="." unique_id=14534935]
 transform = Transform3D(0.7, 0, 0, 0, 0.6701166, 0.20234562, 0, -0.20234562, 0.6701166, 0, 1.4805053, -0.4379988)
 mesh = SubResource("QuadMesh_3ufcg")
+
+[node name="CameraPosition" type="Node3D" parent="." unique_id=384260628]
+transform = Transform3D(1, 0, 0, 0, 0.9573094, 0.28906518, 0, -0.28906518, 0.9573094, 0, 1.6203252, 0.025048196)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1830967097]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.923584, -0.31402588)

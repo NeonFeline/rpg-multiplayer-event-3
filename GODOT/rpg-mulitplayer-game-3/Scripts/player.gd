@@ -6,8 +6,9 @@ const JUMP_VELOCITY = 4.5
 var gravity:Vector3 = Vector3(0,-12,0)
 var SENSITIVITY:float = 1
 
-@export var head:Node3D
-@export var camera:Camera3D
+@export var head: Node3D
+@export var cameraHolder: Node3D
+@export var camera: Camera3D
 
 @export_group("Interact")
 @export var interactRaycast: RayCast3D
@@ -20,8 +21,8 @@ func _ready() -> void:
 func _unhandled_input(event):
 	if event is InputEventMouseMotion:
 		head.rotate_y(-event.relative.x * SENSITIVITY * 0.01)
-		camera.rotate_x(-event.relative.y * SENSITIVITY * 0.01)
-		camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-60), deg_to_rad(75))
+		cameraHolder.rotate_x(-event.relative.y * SENSITIVITY * 0.01)
+		cameraHolder.rotation.x = clamp(cameraHolder.rotation.x, deg_to_rad(-60), deg_to_rad(75))
 
 func _physics_process(delta: float) -> void:
 	move(delta)

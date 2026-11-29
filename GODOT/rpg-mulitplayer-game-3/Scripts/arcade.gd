@@ -3,21 +3,41 @@ extends StaticBody3D
 
 @export var arcadeSubviewport: SubViewport
 @export var screenQuad: MeshInstance3D
+@export var cameraPosition: Node3D
+@export var lookAtAnimationDuration: float
 
 var player: Player = null
 var lastMousePos := Vector2.ZERO
 
+var cameraTween: Tween = null
+
 func startArcade(player: Player):
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	player.process_mode = Node.PROCESS_MODE_DISABLED
+	tweenCamera(player.camera, true)
 	self.player = player
 	arcadeSubviewport.propagate_call("on_arcade_interact", [true])
 
 func stopArcade():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	player.process_mode = Node.PROCESS_MODE_INHERIT
+	tweenCamera(player.camera, false)
 	player = null
 	arcadeSubviewport.propagate_call("on_arcade_interact", [false])
+
+func tweenCamera(camera: Camera3D, toArcade: bool):
+	if cameraTween:
+		cameraTween.kill()
+	cameraTween = create_tween()
+	cameraTween.set_trans(Tween.TRANS_CUBIC)
+	cameraTween.set_ease(Tween.EASE_OUT)
+	cameraTween.set_parallel(true)
+	if (toArcade):
+		cameraTween.tween_property(camera, "global_position", cameraPosition.global_position, lookAtAnimationDuration)
+		cameraTween.tween_property(camera, "global_rotation", cameraPosition.global_rotation, lookAtAnimationDuration)
+	else:
+		cameraTween.tween_property(camera, "position", Vector3.ZERO, lookAtAnimationDuration)
+		cameraTween.tween_property(camera, "rotation", Vector3.ZERO, lookAtAnimationDuration)
 
 func _input(event: InputEvent) -> void:
 	if not player:
