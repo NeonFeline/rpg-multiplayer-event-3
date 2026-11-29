@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://duw1hupfen355"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p6ket"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p6ket"]
+albedo_color = Color(0.61745477, 0.61745477, 0.6174547, 1)
+metallic_specular = 0.4
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_xkb4e"]
+material = SubResource("StandardMaterial3D_p6ket")
+
+[node name="Box" type="StaticBody3D" unique_id=1591399288]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1270638426]
+shape = SubResource("BoxShape3D_p6ket")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2116463435]
+mesh = SubResource("BoxMesh_xkb4e")

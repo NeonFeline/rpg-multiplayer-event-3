@@ -4,7 +4,7 @@
 [ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="2_b8p4c"]
 [ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/Baller/finish.tscn" id="3_an8ho"]
 [ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="3_b8p4c"]
-[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/Player.tscn" id="4_50uls"]
+[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/BallerPlayer.tscn" id="4_50uls"]
 [ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/Baller/stationary_body.tscn" id="5_c5anb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_egfnm"]

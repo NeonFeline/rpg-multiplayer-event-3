@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bym3gl1ijd8e6"]
 
 [ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_l7krm"]
-[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/Player.tscn" id="2_y4n2l"]
+[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/BallerPlayer.tscn" id="2_y4n2l"]
 [ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/Baller/finish.tscn" id="3_egfnm"]
 [ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/Baller/stationary_body.tscn" id="4_y4n2l"]
 [ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="5_egfnm"]

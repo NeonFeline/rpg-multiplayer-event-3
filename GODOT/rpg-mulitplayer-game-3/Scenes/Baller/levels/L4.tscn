@@ -3,7 +3,7 @@
 [ext_resource type="Material" uid="uid://bls4oaleiudrq" path="res://Assets/green_material.tres" id="1_3e3hu"]
 [ext_resource type="Material" uid="uid://ngkdsn0se0bw" path="res://Assets/gold_material.tres" id="2_tfn4h"]
 [ext_resource type="PackedScene" uid="uid://6fgc5uf4s0v4" path="res://Scenes/Baller/finish.tscn" id="3_bhfwv"]
-[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/Player.tscn" id="4_wjmwv"]
+[ext_resource type="PackedScene" uid="uid://i8fivsvk0s5g" path="res://Scenes/Baller/BallerPlayer.tscn" id="4_wjmwv"]
 [ext_resource type="PackedScene" uid="uid://brtotceoewapw" path="res://Scenes/Baller/stationary_body.tscn" id="5_3ampe"]
 [ext_resource type="PackedScene" uid="uid://bmld1xfpu4uwr" path="res://UI/crosshair.tscn" id="6_tfn4h"]
 

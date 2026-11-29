@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dvphbgg5t05jd"]
+
+[ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_oy506"]
+[ext_resource type="PackedScene" uid="uid://b262npywhk0h0" path="res://Scenes/player.tscn" id="2_k1whg"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_k1whg"]
+
+[sub_resource type="Sky" id="Sky_ugu88"]
+sky_material = SubResource("ProceduralSkyMaterial_k1whg")
+
+[sub_resource type="Environment" id="Environment_k1whg"]
+background_mode = 2
+sky = SubResource("Sky_ugu88")
+
+[node name="WorldScene" type="Node" unique_id=395619183]
+
+[node name="Ground" parent="." unique_id=1591399288 instance=ExtResource("1_oy506")]
+transform = Transform3D(100, 0, 0, 0, 1, 0, 0, 0, 100, 0, -0.5, 0)
+
+[node name="ArcadeBuilding" type="Node3D" parent="." unique_id=794533305]
+
+[node name="Box" parent="ArcadeBuilding" unique_id=1794993160 instance=ExtResource("1_oy506")]
+transform = Transform3D(20, 0, 0, 0, 5, 0, 0, 0, 1, -0.2316556, 2.4703097, -13.067966)
+
+[node name="Box6" parent="ArcadeBuilding" unique_id=576173285 instance=ExtResource("1_oy506")]
+transform = Transform3D(20, 0, 0, 0, 1, 0, 0, 0, 20, -0.2316556, 5.3696504, -3.1346035)
+
+[node name="Box4" parent="ArcadeBuilding" unique_id=1970608633 instance=ExtResource("1_oy506")]
+transform = Transform3D(8, 0, 0, 0, 5, 0, 0, 0, 1, -6.1236105, 2.4703097, 6.575987)
+
+[node name="Box7" parent="ArcadeBuilding" unique_id=816445336 instance=ExtResource("1_oy506")]
+transform = Transform3D(8, 0, 0, 0, 1.835, 0, 0, 0, 1, 0.014843106, 6.7420616, 6.575987)
+
+[node name="Label3D" type="Label3D" parent="ArcadeBuilding/Box7" unique_id=1003088339]
+transform = Transform3D(0.125, 0, 0, 0, 0.5449591, 0, 0, 0, 1, 0, 0.09720254, 0.61439705)
+text = "Arcade"
+font_size = 295
+
+[node name="Box5" parent="ArcadeBuilding" unique_id=213795757 instance=ExtResource("1_oy506")]
+transform = Transform3D(8, 0, 0, 0, 5, 0, 0, 0, 1, 5.6345596, 2.4703097, 6.575987)
+
+[node name="Box2" parent="ArcadeBuilding" unique_id=1033217560 instance=ExtResource("1_oy506")]
+transform = Transform3D(-8.742277e-07, 0, 0.99999994, 0, 4.9999995, 0, -20, 0, -4.371139e-08, -10.194708, 2.4703097, -2.896885)
+
+[node name="Box3" parent="ArcadeBuilding" unique_id=971954178 instance=ExtResource("1_oy506")]
+transform = Transform3D(-8.742277e-07, 0, 0.99999994, 0, 4.9999995, 0, -20, 0, -4.371139e-08, 9.7942295, 2.4703097, -2.896885)
+
+[node name="Player" parent="." unique_id=37705661 instance=ExtResource("2_k1whg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.79734)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=723348381]
+environment = SubResource("Environment_k1whg")
