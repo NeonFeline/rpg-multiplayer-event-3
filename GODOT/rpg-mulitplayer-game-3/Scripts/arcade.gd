@@ -5,6 +5,7 @@ extends StaticBody3D
 @export var screenQuad: MeshInstance3D
 @export var cameraPosition: Node3D
 @export var lookAtAnimationDuration: float
+@export var gameLink: String
 
 var player: Player = null
 var lastMousePos := Vector2.ZERO
@@ -12,11 +13,15 @@ var lastMousePos := Vector2.ZERO
 var cameraTween: Tween = null
 
 func startArcade(player: Player):
+	if(arcadeSubviewport == null):
+		if (!gameLink.is_empty()):
+			OS.shell_open(gameLink)
+		return
+		
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	player.process_mode = Node.PROCESS_MODE_DISABLED
 	tweenCamera(player.camera, true)
 	self.player = player
-	arcadeSubviewport.propagate_call("on_arcade_interact", [true])
 
 func stopArcade():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
