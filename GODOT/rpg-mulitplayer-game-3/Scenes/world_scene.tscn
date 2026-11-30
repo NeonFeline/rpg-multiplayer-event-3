@@ -4,6 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://b262npywhk0h0" path="res://Scenes/player.tscn" id="2_k1whg"]
 [ext_resource type="PackedScene" uid="uid://dj6tronbjeo3i" path="res://Scenes/arcade.tscn" id="3_ugu88"]
 [ext_resource type="PackedScene" uid="uid://buplc4610d787" path="res://Scenes/baller_game.tscn" id="4_5qidj"]
+[ext_resource type="Script" uid="uid://bgdvdrtm5valh" path="res://Scripts/QuoteUI.gd" id="5_hlxrk"]
+[ext_resource type="Texture2D" uid="uid://vqo30tqxnqy" path="res://Assets/Sprites/Community_Icon_Payout.png" id="5_wytah"]
+[ext_resource type="Script" uid="uid://ctq5nvqfcbcvp" path="res://Scripts/QuoteData.gd" id="6_wytah"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_k1whg"]
 
@@ -41,6 +44,17 @@ emission_texture = SubResource("ViewportTexture_b102q")
 resource_local_to_scene = true
 material = SubResource("StandardMaterial3D_06ef1")
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_hlxrk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wytah"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_hlxrk")
+
+[sub_resource type="QuadMesh" id="QuadMesh_b102q"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_wytah")
+
 [sub_resource type="ViewportTexture" id="ViewportTexture_dpbhl"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n2p7l"]
@@ -64,6 +78,36 @@ emission_texture = SubResource("ViewportTexture_lrk4t")
 [sub_resource type="QuadMesh" id="QuadMesh_khjn2"]
 resource_local_to_scene = true
 material = SubResource("StandardMaterial3D_6feye")
+
+[sub_resource type="Resource" id="Resource_wytah"]
+script = ExtResource("6_wytah")
+quote = "Poland Mountain!"
+author = "goblin67"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
+[sub_resource type="Resource" id="Resource_b102q"]
+script = ExtResource("6_wytah")
+quote = "Ale w święta nie można programować. Bo bug się rodzi."
+author = "Kapelusznik"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
+[sub_resource type="Resource" id="Resource_06ef1"]
+script = ExtResource("6_wytah")
+quote = "Jak kogoś nie stać na dom, to kupi pół"
+author = "dr. inż. Rafał Walkowiak"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
+[sub_resource type="Resource" id="Resource_dpbhl"]
+script = ExtResource("6_wytah")
+quote = "Panie i Panowie, zerujemy!"
+author = "Analiza matematyczna"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
+[sub_resource type="Resource" id="Resource_n2p7l"]
+script = ExtResource("6_wytah")
+quote = "Siódma grupa już, a dopiero jedna osoba znalazła błąd... i jeszcze od ilu lat to było"
+author = "dr inż. Rafał Walkowiak"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
 
 [node name="WorldScene" type="Node" unique_id=395619183]
 
@@ -115,6 +159,7 @@ mesh = SubResource("QuadMesh_wytah")
 
 [node name="BluechArcade" parent="." unique_id=1591529630 instance=ExtResource("3_ugu88")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.629334, 0, -11.107176)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
 
 [node name="Label3D" parent="BluechArcade/Box" parent_id_path=PackedInt32Array(1591529630, 1591399288) index="2" unique_id=1377765148]
 text = "Bulech"
@@ -122,8 +167,18 @@ text = "Bulech"
 [node name="Screen" parent="BluechArcade" index="8" unique_id=14534935]
 mesh = SubResource("QuadMesh_dvvke")
 
+[node name="PayoutArcade" parent="." unique_id=1844994167 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.583403, 0, -11.107176)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="PayoutArcade/Box" parent_id_path=PackedInt32Array(1844994167, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="PayoutArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_b102q")
+
 [node name="KiteSliderArcade" parent="." unique_id=1065503730 instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2152689, 0, -11.107176)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8357055, 0, -11.107176)
 
 [node name="Label3D" parent="KiteSliderArcade/Box" parent_id_path=PackedInt32Array(1065503730, 1591399288) index="2" unique_id=1377765148]
 text = "Kite Slider"
@@ -132,7 +187,7 @@ text = "Kite Slider"
 mesh = SubResource("QuadMesh_0tdxp")
 
 [node name="GTA67Arcade" parent="." unique_id=1122663069 instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4738226, 0, -11.107176)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7687134, 0, -11.107176)
 
 [node name="Label3D" parent="GTA67Arcade/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
 text = "GTA 6.7"
@@ -140,7 +195,76 @@ text = "GTA 6.7"
 [node name="Screen" parent="GTA67Arcade" index="8" unique_id=14534935]
 mesh = SubResource("QuadMesh_khjn2")
 
+[node name="Control" type="Control" parent="." unique_id=789562620 node_paths=PackedStringArray("quoteLabel", "authorLabel", "pressKeyToContinueLabel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("5_hlxrk")
+quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l")])
+quoteLabel = NodePath("QuoteLabel")
+authorLabel = NodePath("RichTextLabel")
+pressKeyToContinueLabel = NodePath("QuoteLabel2")
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=789925556]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.446777, 0.44677705, 0.44677705, 1)
+
+[node name="QuoteLabel" type="Label" parent="Control" unique_id=1234248517]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -223.0
+offset_top = -46.0
+offset_right = 231.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "POLAND MOUNTAIN!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Control" unique_id=583023097]
+layout_mode = 0
+offset_left = 570.0
+offset_top = 356.0
+offset_right = 885.0
+offset_bottom = 380.0
+bbcode_enabled = true
+text = "[i] goblin67 [/i]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QuoteLabel2" type="Label" parent="Control" unique_id=1724737550]
+modulate = Color(0.64, 0.64, 0.64, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -114.5
+offset_top = 196.5
+offset_right = 114.5
+offset_bottom = 245.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "PRESS ANY KEY TO CONTINUE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [editable path="BallerArcade"]
 [editable path="BluechArcade"]
+[editable path="PayoutArcade"]
 [editable path="KiteSliderArcade"]
 [editable path="GTA67Arcade"]
