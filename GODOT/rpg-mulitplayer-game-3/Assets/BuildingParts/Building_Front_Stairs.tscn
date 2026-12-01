@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cum6jr0vehl44"]
+
+[ext_resource type="Material" uid="uid://gr6njfh6sq1a" path="res://Assets/BuildingMaterials/building_white_wall.tres" id="1_lwd47"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_e886d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e886d"]
+size = Vector3(2.2854767, 1.7280884, 3.001709)
+
+[node name="Building_FrontStairs" type="StaticBody3D" unique_id=1822759239]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2143892488]
+transform = Transform3D(-1.7484555e-07, 0, 3, 0, 1, 0, -4, 0, -1.3113416e-07, 0, 0.5, 0)
+material_override = ExtResource("1_lwd47")
+mesh = SubResource("PrismMesh_e886d")
+
+[node name="Collision" type="CollisionShape3D" parent="." unique_id=1204068150]
+transform = Transform3D(-3.401808e-08, 2.7449135e-08, 1, 0.4396128, 0.89818734, -9.69968e-09, -0.89818734, 0.4396128, -4.262161e-08, 0.003296044, -0.28128946, 0.64524674)
+shape = SubResource("BoxShape3D_e886d")

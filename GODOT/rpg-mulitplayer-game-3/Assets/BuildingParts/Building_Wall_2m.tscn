@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://7m4hjrclllon"]
+
+[ext_resource type="Material" uid="uid://bnvgl515rqxf2" path="res://Assets/BuildingMaterials/building_brown_wall.tres" id="1_qxd5h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pnm5e"]
+albedo_color = Color(0.3183377, 0.062420733, 0.050276235, 1)
+metallic_specular = 0.3
+roughness = 0.76
+
+[sub_resource type="BoxMesh" id="BoxMesh_dvvke"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_qxd5h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nqoyi"]
+size = Vector3(4.0340576, 4.001766, 0.20501709)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pnm5e"]
+size = Vector3(0.5993309, 4.0004883, 0.600647)
+
+[node name="Building_Wall_2m" type="StaticBody3D" unique_id=168186810]
+
+[node name="MainWall" type="MeshInstance3D" parent="." unique_id=281902377]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 0.2, 0, 2, 0)
+material_override = SubResource("StandardMaterial3D_pnm5e")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="RightPole" type="MeshInstance3D" parent="." unique_id=442399044]
+transform = Transform3D(0.6, 0, 0, 0, 4, 0, 0, 0, 0.6, 2, 2, 0)
+material_override = ExtResource("1_qxd5h")
+mesh = SubResource("BoxMesh_qxd5h")
+
+[node name="LeftPole" type="MeshInstance3D" parent="." unique_id=942985079]
+transform = Transform3D(0.6, 0, 0, 0, 4, 0, 0, 0, 0.6, -2, 2, 0)
+material_override = ExtResource("1_qxd5h")
+mesh = SubResource("BoxMesh_qxd5h")
+
+[node name="MainWall_Collision" type="CollisionShape3D" parent="." unique_id=552260050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_nqoyi")
+
+[node name="RightPole_Collision" type="CollisionShape3D" parent="." unique_id=1387299936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.9997871, 0)
+shape = SubResource("BoxShape3D_pnm5e")
+
+[node name="LeftPole_Collision" type="CollisionShape3D" parent="." unique_id=375688471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1.9997871, 0)
+shape = SubResource("BoxShape3D_pnm5e")

@@ -1,83 +1,50 @@
 [gd_scene format=3 uid="uid://dvphbgg5t05jd"]
 
+[ext_resource type="Material" uid="uid://bn5y5rb4t2jyy" path="res://Assets/BuildingMaterials/street_black.tres" id="1_miamw"]
 [ext_resource type="PackedScene" uid="uid://duw1hupfen355" path="res://Scenes/box.tscn" id="1_oy506"]
 [ext_resource type="PackedScene" uid="uid://b262npywhk0h0" path="res://Scenes/player.tscn" id="2_k1whg"]
+[ext_resource type="Material" uid="uid://gr6njfh6sq1a" path="res://Assets/BuildingMaterials/building_white_wall.tres" id="3_dpbhl"]
+[ext_resource type="PackedScene" uid="uid://b672c7iy4snmh" path="res://Assets/BuildingParts/Building_Foundation.tscn" id="3_khjn2"]
 [ext_resource type="PackedScene" uid="uid://dj6tronbjeo3i" path="res://Scenes/arcade.tscn" id="3_ugu88"]
 [ext_resource type="PackedScene" uid="uid://buplc4610d787" path="res://Scenes/baller_game.tscn" id="4_5qidj"]
+[ext_resource type="PackedScene" uid="uid://dnp0cqk0uq74g" path="res://Assets/BuildingParts/Building_Ceiling.tscn" id="4_12jfq"]
+[ext_resource type="PackedScene" uid="uid://7m4hjrclllon" path="res://Assets/BuildingParts/Building_Wall_2m.tscn" id="4_dpbhl"]
 [ext_resource type="Script" uid="uid://bgdvdrtm5valh" path="res://Scripts/QuoteUI.gd" id="5_hlxrk"]
+[ext_resource type="PackedScene" uid="uid://crca76m40rxyi" path="res://Assets/BuildingParts/Building_Wall_2m_GroundFloor.tscn" id="5_n2p7l"]
 [ext_resource type="Texture2D" uid="uid://vqo30tqxnqy" path="res://Assets/Sprites/Community_Icon_Payout.png" id="5_wytah"]
 [ext_resource type="Script" uid="uid://ctq5nvqfcbcvp" path="res://Scripts/QuoteData.gd" id="6_wytah"]
+[ext_resource type="PackedScene" uid="uid://b4243h0hfolj8" path="res://Assets/BuildingParts/Building_Addon_Banner_Arcade.tscn" id="9_miamw"]
+[ext_resource type="PackedScene" uid="uid://b0y1wlug4kcyc" path="res://Assets/BuildingParts/Building_Lamp.tscn" id="11_827co"]
+[ext_resource type="PackedScene" uid="uid://lroviu2e1hce" path="res://Assets/BuildingParts/Building_Wall_2m_LargeWindow_Bottom.tscn" id="12_lrk4t"]
+[ext_resource type="PackedScene" uid="uid://pj04xk7vu7vr" path="res://Assets/BuildingParts/Building_Wall_2m_LargeWindow_Top.tscn" id="13_6feye"]
+[ext_resource type="Material" uid="uid://bcvbyarhirsqn" path="res://Assets/BuildingMaterials/street_grey.tres" id="16_12jfq"]
+[ext_resource type="PackedScene" uid="uid://ono2sa4ivn8c" path="res://Assets/BuildingParts/Street_Lamp.tscn" id="19_1r8y1"]
+[ext_resource type="PackedScene" uid="uid://bc2s8mp0gf01h" path="res://Assets/BuildingParts/Building_Addon_Banner_Cyan.tscn" id="20_cmwhy"]
+[ext_resource type="PackedScene" uid="uid://dws28ijss8eyh" path="res://Assets/BuildingParts/Building_Addon_Banner_Pink.tscn" id="21_yt7c5"]
+[ext_resource type="Material" uid="uid://blo3saqg14cev" path="res://Assets/snow.tres" id="22_7d13l"]
+[ext_resource type="PackedScene" uid="uid://cq00ipn1po30o" path="res://Assets/BuildingParts/Street_ChristmasLights.tscn" id="23_dod1m"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_k1whg"]
+[sub_resource type="BoxMesh" id="BoxMesh_3ffgu"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_lrk4t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yhv6d"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_slqnt"]
 
 [sub_resource type="Sky" id="Sky_ugu88"]
-sky_material = SubResource("ProceduralSkyMaterial_k1whg")
+sky_material = SubResource("PanoramaSkyMaterial_slqnt")
 
 [sub_resource type="Environment" id="Environment_k1whg"]
 background_mode = 2
 sky = SubResource("Sky_ugu88")
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_5qidj"]
-viewport_path = NodePath("Screen/BallerGame")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hlxrk"]
-resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_5qidj")
-emission_enabled = true
-emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_5qidj")
-
-[sub_resource type="QuadMesh" id="QuadMesh_wytah"]
-resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_hlxrk")
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_b102q"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_06ef1"]
-resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_b102q")
-emission_enabled = true
-emission_energy_multiplier = 1.2
-emission_texture = SubResource("ViewportTexture_b102q")
-
-[sub_resource type="QuadMesh" id="QuadMesh_dvvke"]
-resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_06ef1")
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_hlxrk"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wytah"]
-resource_local_to_scene = true
-albedo_texture = ExtResource("5_wytah")
-emission_texture = SubResource("ViewportTexture_hlxrk")
-
-[sub_resource type="QuadMesh" id="QuadMesh_b102q"]
-resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_wytah")
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_dpbhl"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n2p7l"]
-resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_dpbhl")
-emission_enabled = true
-emission_texture = SubResource("ViewportTexture_dpbhl")
-
-[sub_resource type="QuadMesh" id="QuadMesh_0tdxp"]
-resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_n2p7l")
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_lrk4t"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6feye"]
-resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_lrk4t")
-emission_enabled = true
-emission_texture = SubResource("ViewportTexture_lrk4t")
-
-[sub_resource type="QuadMesh" id="QuadMesh_khjn2"]
-resource_local_to_scene = true
-material = SubResource("StandardMaterial3D_6feye")
+ambient_light_source = 2
+ambient_light_color = Color(0.07867583, 0.18184876, 0.33232275, 1)
+fog_enabled = true
+fog_light_color = Color(0.12012636, 0.13437861, 0.15677723, 1)
+fog_density = 0.04
+fog_height = 1.0
+volumetric_fog_density = 0.5
 
 [sub_resource type="Resource" id="Resource_wytah"]
 script = ExtResource("6_wytah")
@@ -109,91 +76,961 @@ quote = "Siódma grupa już, a dopiero jedna osoba znalazła błąd... i jeszcze
 author = "dr inż. Rafał Walkowiak"
 metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
 
+[sub_resource type="Resource" id="Resource_yt7c5"]
+script = ExtResource("6_wytah")
+quote = "Dziś jest równie dobre na zrobienie czegoś wielkiego"
+author = "Gahlammon"
+metadata/_custom_type_script = "uid://ctq5nvqfcbcvp"
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_0ql52"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kbi8e"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_0ql52")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_0ql52")
+
+[sub_resource type="QuadMesh" id="QuadMesh_tgfwc"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_kbi8e")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_rjkg4"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ivfjp"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_rjkg4")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_rjkg4")
+
+[sub_resource type="QuadMesh" id="QuadMesh_mp1t7"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_ivfjp")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_7rv7f"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vbde3"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_7rv7f")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_7rv7f")
+
+[sub_resource type="QuadMesh" id="QuadMesh_ts8ld"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_vbde3")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_mpsdb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7jvnk"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_mpsdb")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_mpsdb")
+
+[sub_resource type="QuadMesh" id="QuadMesh_pftod"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_7jvnk")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_cedgx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ewx1"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_cedgx")
+
+[sub_resource type="QuadMesh" id="QuadMesh_kgbwo"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_4ewx1")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_pjg2s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4684"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_pjg2s")
+
+[sub_resource type="QuadMesh" id="QuadMesh_pso8a"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_s4684")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_dutb3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q64b4"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_dutb3")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_dutb3")
+
+[sub_resource type="QuadMesh" id="QuadMesh_fkq0u"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_q64b4")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_td51q"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_brx7m"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_td51q")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_td51q")
+
+[sub_resource type="QuadMesh" id="QuadMesh_q0red"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_brx7m")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_x5nqq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jtwb4"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_x5nqq")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_x5nqq")
+
+[sub_resource type="QuadMesh" id="QuadMesh_bsrxy"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_jtwb4")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_t6ch5"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_54tvb"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_t6ch5")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_t6ch5")
+
+[sub_resource type="QuadMesh" id="QuadMesh_3gqpn"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_54tvb")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_mpexk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4bc8"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_mpexk")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_mpexk")
+
+[sub_resource type="QuadMesh" id="QuadMesh_yggnt"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_s4bc8")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_13ih1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7u8k"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_13ih1")
+
+[sub_resource type="QuadMesh" id="QuadMesh_u0ixf"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_f7u8k")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_e8d2t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oisnc"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_e8d2t")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_e8d2t")
+
+[sub_resource type="QuadMesh" id="QuadMesh_vu5jx"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_oisnc")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_n251r"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bmr5r"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_n251r")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_n251r")
+
+[sub_resource type="QuadMesh" id="QuadMesh_n86te"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_bmr5r")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_31su4"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hcbd2"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_31su4")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_31su4")
+
+[sub_resource type="QuadMesh" id="QuadMesh_qplnv"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_hcbd2")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_xcl7f"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5wh08"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_xcl7f")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_xcl7f")
+
+[sub_resource type="QuadMesh" id="QuadMesh_053iy"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_5wh08")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_hd0gd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_345bg"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_hd0gd")
+
+[sub_resource type="QuadMesh" id="QuadMesh_vbshr"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_345bg")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_oeup0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8hfcl"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_oeup0")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_oeup0")
+
+[sub_resource type="QuadMesh" id="QuadMesh_qn0u3"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_8hfcl")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_e1ndj"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fn5yx"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_e1ndj")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_e1ndj")
+
+[sub_resource type="QuadMesh" id="QuadMesh_u43my"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_fn5yx")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_pnrl5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a7slb"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_pnrl5")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_pnrl5")
+
+[sub_resource type="QuadMesh" id="QuadMesh_rru2r"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_a7slb")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_wx731"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gd3yk"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_wx731")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_wx731")
+
+[sub_resource type="QuadMesh" id="QuadMesh_5xue8"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_gd3yk")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_f5gkj"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_klbjk"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_f5gkj")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_f5gkj")
+
+[sub_resource type="QuadMesh" id="QuadMesh_ut8lf"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_klbjk")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_di1uk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a25nc"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_di1uk")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_di1uk")
+
+[sub_resource type="QuadMesh" id="QuadMesh_gwdoc"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_a25nc")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_jn7fk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_10t5n"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_jn7fk")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_jn7fk")
+
+[sub_resource type="QuadMesh" id="QuadMesh_voymd"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_10t5n")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_3tk75"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shlrg"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_3tk75")
+
+[sub_resource type="QuadMesh" id="QuadMesh_n7w6k"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_shlrg")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_nkfop"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a5yxq"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_nkfop")
+
+[sub_resource type="QuadMesh" id="QuadMesh_033n4"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_a5yxq")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_i4q18"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oos0q"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_i4q18")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_i4q18")
+
+[sub_resource type="QuadMesh" id="QuadMesh_rujvm"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_oos0q")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_7h8b3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_12b7i"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_7h8b3")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_7h8b3")
+
+[sub_resource type="QuadMesh" id="QuadMesh_wxpa3"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_12b7i")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_i4s8y"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsin2"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_i4s8y")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_i4s8y")
+
+[sub_resource type="QuadMesh" id="QuadMesh_c887a"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_hsin2")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_65ivn"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sbavx"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_65ivn")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_65ivn")
+
+[sub_resource type="QuadMesh" id="QuadMesh_fpuch"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_sbavx")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_cncnw"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uihpd"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_cncnw")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_cncnw")
+
+[sub_resource type="QuadMesh" id="QuadMesh_5b287"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_uihpd")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_xobgp"]
+viewport_path = NodePath("Screen/BallerGame")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2fybh"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_xobgp")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_xobgp")
+
+[sub_resource type="QuadMesh" id="QuadMesh_32var"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_2fybh")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_ta7ot"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_34sy4"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_ta7ot")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_ta7ot")
+
+[sub_resource type="QuadMesh" id="QuadMesh_evsc3"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_34sy4")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_alcuh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_24x2g"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_alcuh")
+emission_enabled = true
+emission_energy_multiplier = 1.2
+emission_texture = SubResource("ViewportTexture_alcuh")
+
+[sub_resource type="QuadMesh" id="QuadMesh_q4tlo"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_24x2g")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_53gwm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r08k0"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_53gwm")
+
+[sub_resource type="QuadMesh" id="QuadMesh_b43h2"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_r08k0")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_4vjk7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y3a7q"]
+resource_local_to_scene = true
+albedo_texture = ExtResource("5_wytah")
+emission_texture = SubResource("ViewportTexture_4vjk7")
+
+[sub_resource type="QuadMesh" id="QuadMesh_yv0ww"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_y3a7q")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_qyafe"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rrxvl"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_qyafe")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_qyafe")
+
+[sub_resource type="QuadMesh" id="QuadMesh_2t1um"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_rrxvl")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_y08vt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3k6t7"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_y08vt")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_y08vt")
+
+[sub_resource type="QuadMesh" id="QuadMesh_4cq0a"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_3k6t7")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_use7p"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slqnt"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_use7p")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_use7p")
+
+[sub_resource type="QuadMesh" id="QuadMesh_bwfy0"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_slqnt")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_i4nwv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dlfae"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_i4nwv")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_i4nwv")
+
+[sub_resource type="QuadMesh" id="QuadMesh_x46nr"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_dlfae")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e886d"]
+size = Vector3(18, 1, 18)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_827co"]
+size = Vector3(17.901245, 1, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1r8y1"]
+size = Vector3(2.8374634, 1, 2)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yt7c5"]
+lifetime_randomness = 1.0
+emission_shape = 3
+emission_box_extents = Vector3(1, 0.1, 1)
+collision_mode = 2
+collision_use_scale = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_0ql52"]
+material = ExtResource("22_7d13l")
+size = Vector2(0.1, 0.1)
+
+[sub_resource type="Skin" id="Skin_7d13l"]
+
 [node name="WorldScene" type="Node" unique_id=395619183]
 
+[node name="Road" type="MeshInstance3D" parent="." unique_id=265576583]
+transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, 0, 0, 0)
+material_override = ExtResource("1_miamw")
+mesh = SubResource("BoxMesh_3ffgu")
+
 [node name="Ground" parent="." unique_id=1591399288 instance=ExtResource("1_oy506")]
-transform = Transform3D(100, 0, 0, 0, 1, 0, 0, 0, 100, 0, -0.5, 0)
+transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, 0, -0.5, 0)
+visible = false
 
 [node name="ArcadeBuilding" type="Node3D" parent="." unique_id=794533305]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, 0)
 
-[node name="Box" parent="ArcadeBuilding" unique_id=1794993160 instance=ExtResource("1_oy506")]
-transform = Transform3D(20, 0, 0, 0, 5, 0, 0, 0, 1, -0.2316556, 2.4703097, -13.067966)
+[node name="Building_Foundation" parent="ArcadeBuilding" unique_id=242096239 instance=ExtResource("3_khjn2")]
 
-[node name="Box6" parent="ArcadeBuilding" unique_id=576173285 instance=ExtResource("1_oy506")]
-transform = Transform3D(20, 0, 0, 0, 1, 0, 0, 0, 20, -0.2316556, 5.3696504, -3.1346035)
+[node name="Building_Ceiling" parent="ArcadeBuilding" unique_id=1842477840 instance=ExtResource("4_12jfq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
 
-[node name="Box4" parent="ArcadeBuilding" unique_id=1970608633 instance=ExtResource("1_oy506")]
-transform = Transform3D(8, 0, 0, 0, 5, 0, 0, 0, 1, -6.1236105, 2.4703097, 6.575987)
+[node name="Foundation2" type="MeshInstance3D" parent="ArcadeBuilding" unique_id=1853739686]
+transform = Transform3D(5.2, 0, 0, 0, 2.1, 0, 0, 0, 1.1, 0, 5, 0)
+material_override = ExtResource("3_dpbhl")
+mesh = SubResource("BoxMesh_lrk4t")
 
-[node name="Box7" parent="ArcadeBuilding" unique_id=816445336 instance=ExtResource("1_oy506")]
-transform = Transform3D(8, 0, 0, 0, 1.835, 0, 0, 0, 1, 0.014843106, 6.7420616, 6.575987)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ArcadeBuilding/Foundation2" unique_id=1110987407]
+shape = SubResource("BoxShape3D_yhv6d")
 
-[node name="Label3D" type="Label3D" parent="ArcadeBuilding/Box7" unique_id=1003088339]
-transform = Transform3D(0.125, 0, 0, 0, 0.5449591, 0, 0, 0, 1, 0, 0.09720254, 0.61439705)
-text = "Arcade"
-font_size = 295
+[node name="BuildingWall_2m17" parent="ArcadeBuilding" unique_id=168186810 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 4, 0)
 
-[node name="Box5" parent="ArcadeBuilding" unique_id=213795757 instance=ExtResource("1_oy506")]
-transform = Transform3D(8, 0, 0, 0, 5, 0, 0, 0, 1, 5.6345596, 2.4703097, 6.575987)
+[node name="BuildingWall_2m18" parent="ArcadeBuilding" unique_id=292469154 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 8, 0)
 
-[node name="Box2" parent="ArcadeBuilding" unique_id=1033217560 instance=ExtResource("1_oy506")]
-transform = Transform3D(-8.742277e-07, 0, 0.99999994, 0, 4.9999995, 0, -20, 0, -4.371139e-08, -10.194708, 2.4703097, -2.896885)
+[node name="BuildingWall_2m" parent="ArcadeBuilding" unique_id=1479970352 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 3.5, 0, -1.5)
 
-[node name="Box3" parent="ArcadeBuilding" unique_id=971954178 instance=ExtResource("1_oy506")]
-transform = Transform3D(-8.742277e-07, 0, 0.99999994, 0, 4.9999995, 0, -20, 0, -4.371139e-08, 9.7942295, 2.4703097, -2.896885)
+[node name="BuildingWall_2m4" parent="ArcadeBuilding" unique_id=1785219178 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -3.5, 0, -1.5)
+
+[node name="BuildingWall_2m5" parent="ArcadeBuilding" unique_id=346708004 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -6.5, 0, -4.5)
+
+[node name="BuildingWall_2m6" parent="ArcadeBuilding" unique_id=1711420804 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -9.5, 0, -7.5)
+
+[node name="BuildingWall_2m2" parent="ArcadeBuilding" unique_id=1951689642 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 6.5, 0, -4.5)
+
+[node name="BuildingWall_2m3" parent="ArcadeBuilding" unique_id=1055266792 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 9.5, 0, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom" parent="ArcadeBuilding" unique_id=221736264 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom3" parent="ArcadeBuilding" unique_id=1494970432 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom4" parent="ArcadeBuilding" unique_id=653360049 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom5" parent="ArcadeBuilding" unique_id=1280564897 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom6" parent="ArcadeBuilding" unique_id=1879980159 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom7" parent="ArcadeBuilding" unique_id=532427636 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom2" parent="ArcadeBuilding" unique_id=366854454 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom8" parent="ArcadeBuilding" unique_id=1610879733 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom9" parent="ArcadeBuilding" unique_id=1216436234 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 8, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom10" parent="ArcadeBuilding" unique_id=319020373 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom11" parent="ArcadeBuilding" unique_id=1920847340 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom12" parent="ArcadeBuilding" unique_id=1047805299 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 8, -7.5)
+
+[node name="Label3D" type="Label3D" parent="ArcadeBuilding" unique_id=1001954344]
+transform = Transform3D(1, 0, 0, 0, 1, -1.1920929e-07, 0, 1.1920929e-07, 1, 0, 5, 0.550774)
+modulate = Color(0, 0.9168184, 0.8020665, 1)
+text = "ARCADE"
+font_size = 240
+outline_size = 80
+
+[node name="BuildingWall_2m7" parent="ArcadeBuilding" unique_id=2038326498 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 9.5, 0, -10.5)
+
+[node name="BuildingWall_2m8" parent="ArcadeBuilding" unique_id=1391408686 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 6.5, 0, -13.5)
+
+[node name="BuildingWall_2m9" parent="ArcadeBuilding" unique_id=852661989 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 3.5, 0, -16.5)
+
+[node name="BuildingWall_2m10" parent="ArcadeBuilding" unique_id=607323022 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -3.5, 0, -16.5)
+
+[node name="BuildingWall_2m13" parent="ArcadeBuilding" unique_id=1031371355 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, -18)
+
+[node name="BuildingWall_2m11" parent="ArcadeBuilding" unique_id=2105844061 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -6.5, 0, -13.5)
+
+[node name="BuildingWall_2m12" parent="ArcadeBuilding" unique_id=1868506589 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -9.5, 0, -10.5)
+
+[node name="Building_Addon_Banner" parent="ArcadeBuilding" unique_id=1378783580 instance=ExtResource("9_miamw")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -5, 6, -3)
+
+[node name="Building_Lamp" parent="ArcadeBuilding" unique_id=327303189 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 2.6226832e-07, 4, -3)
+
+[node name="Building_Lamp2" parent="ArcadeBuilding" unique_id=1647789674 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 6.119594e-07, 4, -7)
+
+[node name="Building_Lamp3" parent="ArcadeBuilding" unique_id=1809504048 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 9.616506e-07, 4, -11)
+
+[node name="Building_Lamp10" parent="ArcadeBuilding" unique_id=372807602 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 1.3113416e-06, 4, -15)
+
+[node name="Building_Lamp11" parent="ArcadeBuilding" unique_id=679248136 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, -3.9999986, 4, -15)
+
+[node name="Building_Lamp12" parent="ArcadeBuilding" unique_id=528845949 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 4.0000014, 4, -15)
+
+[node name="Building_Lamp4" parent="ArcadeBuilding" unique_id=809543319 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, -3.999999, 4, -11)
+
+[node name="Building_Lamp6" parent="ArcadeBuilding" unique_id=1526400569 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 4.000001, 4, -11)
+
+[node name="Building_Lamp5" parent="ArcadeBuilding" unique_id=938566200 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, -3.9999993, 4, -7.0000005)
+
+[node name="Building_Lamp8" parent="ArcadeBuilding" unique_id=391632956 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, -7.9999995, 4, -7.0000005)
+
+[node name="Building_Lamp9" parent="ArcadeBuilding" unique_id=1575266479 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 8.000001, 4, -6.9999995)
+
+[node name="Building_Lamp7" parent="ArcadeBuilding" unique_id=575058899 instance=ExtResource("11_827co")]
+transform = Transform3D(1, 8.742277e-08, 3.8213705e-15, 0, -4.371139e-08, 1, 8.742277e-08, -1, -4.371139e-08, 4.0000005, 4, -6.9999995)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="ArcadeBuilding" unique_id=1834053051]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -1.0000001, 5, 0.99999994)
+light_color = Color(0, 1, 1, 1)
+light_energy = 2.5
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="ArcadeBuilding" unique_id=2129402360]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.99999994, 5, 1.0000001)
+light_color = Color(0, 1, 1, 1)
+light_energy = 2.5
+
+[node name="ArcadeBuilding2" type="Node3D" parent="." unique_id=1700193461]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 1, -30)
+
+[node name="Building_Foundation" parent="ArcadeBuilding2" unique_id=391761119 instance=ExtResource("3_khjn2")]
+
+[node name="BuildingWall_2m17" parent="ArcadeBuilding2" unique_id=733822852 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 4, 0)
+
+[node name="BuildingWall_2m18" parent="ArcadeBuilding2" unique_id=1351335538 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 8, 0)
+
+[node name="BuildingWall_2m" parent="ArcadeBuilding2" unique_id=1446161339 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 3.5, 0, -1.5)
+
+[node name="BuildingWall_2m4" parent="ArcadeBuilding2" unique_id=478765943 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -3.5, 0, -1.5)
+
+[node name="BuildingWall_2m5" parent="ArcadeBuilding2" unique_id=1081749827 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -6.5, 0, -4.5)
+
+[node name="BuildingWall_2m6" parent="ArcadeBuilding2" unique_id=43536359 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -9.5, 0, -7.5)
+
+[node name="BuildingWall_2m2" parent="ArcadeBuilding2" unique_id=1044644525 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 6.5, 0, -4.5)
+
+[node name="BuildingWall_2m3" parent="ArcadeBuilding2" unique_id=1042005573 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 9.5, 0, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom" parent="ArcadeBuilding2" unique_id=1372584368 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom3" parent="ArcadeBuilding2" unique_id=2093305667 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom4" parent="ArcadeBuilding2" unique_id=1826779411 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom5" parent="ArcadeBuilding2" unique_id=1787479547 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom6" parent="ArcadeBuilding2" unique_id=998441207 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom7" parent="ArcadeBuilding2" unique_id=1881104054 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom2" parent="ArcadeBuilding2" unique_id=757761497 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom8" parent="ArcadeBuilding2" unique_id=275788682 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom9" parent="ArcadeBuilding2" unique_id=1902979676 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 8, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom10" parent="ArcadeBuilding2" unique_id=1808786578 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom11" parent="ArcadeBuilding2" unique_id=1806148375 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom12" parent="ArcadeBuilding2" unique_id=603767413 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 8, -7.5)
+
+[node name="BuildingWall_2m7" parent="ArcadeBuilding2" unique_id=907541885 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 9.5, 0, -10.5)
+
+[node name="BuildingWall_2m8" parent="ArcadeBuilding2" unique_id=1310703859 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 6.5, 0, -13.5)
+
+[node name="BuildingWall_2m9" parent="ArcadeBuilding2" unique_id=1310812147 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 3.5, 0, -16.5)
+
+[node name="BuildingWall_2m10" parent="ArcadeBuilding2" unique_id=792432664 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -3.5, 0, -16.5)
+
+[node name="BuildingWall_2m13" parent="ArcadeBuilding2" unique_id=1949653748 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, -18)
+
+[node name="BuildingWall_2m11" parent="ArcadeBuilding2" unique_id=1318501188 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -6.5, 0, -13.5)
+
+[node name="BuildingWall_2m12" parent="ArcadeBuilding2" unique_id=1531747061 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -9.5, 0, -10.5)
+
+[node name="ArcadeBuilding3" type="Node3D" parent="." unique_id=891024885]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, 1, -15)
+
+[node name="Building_Foundation" parent="ArcadeBuilding3" unique_id=537839966 instance=ExtResource("3_khjn2")]
+
+[node name="BuildingWall_2m17" parent="ArcadeBuilding3" unique_id=2048373420 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 4, 0)
+
+[node name="BuildingWall_2m18" parent="ArcadeBuilding3" unique_id=269840808 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 8, 0)
+
+[node name="BuildingWall_2m" parent="ArcadeBuilding3" unique_id=1181685339 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 3.5, 0, -1.5)
+
+[node name="BuildingWall_2m4" parent="ArcadeBuilding3" unique_id=1764473027 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -3.5, 0, -1.5)
+
+[node name="BuildingWall_2m5" parent="ArcadeBuilding3" unique_id=1677703748 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -6.5, 0, -4.5)
+
+[node name="BuildingWall_2m6" parent="ArcadeBuilding3" unique_id=2587849 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -9.5, 0, -7.5)
+
+[node name="BuildingWall_2m2" parent="ArcadeBuilding3" unique_id=2069792057 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 6.5, 0, -4.5)
+
+[node name="BuildingWall_2m3" parent="ArcadeBuilding3" unique_id=1173625357 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 9.5, 0, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom" parent="ArcadeBuilding3" unique_id=917412754 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom3" parent="ArcadeBuilding3" unique_id=2041402467 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom4" parent="ArcadeBuilding3" unique_id=881034145 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom5" parent="ArcadeBuilding3" unique_id=2133426922 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom6" parent="ArcadeBuilding3" unique_id=2003103310 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom7" parent="ArcadeBuilding3" unique_id=1567390318 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom2" parent="ArcadeBuilding3" unique_id=397841742 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom8" parent="ArcadeBuilding3" unique_id=1656236763 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom9" parent="ArcadeBuilding3" unique_id=46493976 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 8, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom10" parent="ArcadeBuilding3" unique_id=1465627204 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom11" parent="ArcadeBuilding3" unique_id=2088470974 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom12" parent="ArcadeBuilding3" unique_id=518130424 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 8, -7.5)
+
+[node name="BuildingWall_2m7" parent="ArcadeBuilding3" unique_id=316334877 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 9.5, 0, -10.5)
+
+[node name="BuildingWall_2m8" parent="ArcadeBuilding3" unique_id=2063025258 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 6.5, 0, -13.5)
+
+[node name="BuildingWall_2m9" parent="ArcadeBuilding3" unique_id=708780890 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 3.5, 0, -16.5)
+
+[node name="BuildingWall_2m10" parent="ArcadeBuilding3" unique_id=1869672723 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -3.5, 0, -16.5)
+
+[node name="BuildingWall_2m13" parent="ArcadeBuilding3" unique_id=1834670832 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, -18)
+
+[node name="BuildingWall_2m11" parent="ArcadeBuilding3" unique_id=2034862437 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -6.5, 0, -13.5)
+
+[node name="BuildingWall_2m12" parent="ArcadeBuilding3" unique_id=24721400 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -9.5, 0, -10.5)
+
+[node name="ArcadeBuilding4" type="Node3D" parent="." unique_id=1182871105]
+transform = Transform3D(-2.1855693e-07, 0, 1, 0, 1, 0, -1, 0, -2.1855693e-07, -15, 1, -15)
+
+[node name="Building_Foundation" parent="ArcadeBuilding4" unique_id=904979959 instance=ExtResource("3_khjn2")]
+
+[node name="BuildingWall_2m17" parent="ArcadeBuilding4" unique_id=851593042 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 4, 0)
+
+[node name="BuildingWall_2m18" parent="ArcadeBuilding4" unique_id=244041229 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 1.4901161e-07, 0, 1, 0, -1.4901161e-07, 0, 0.9999999, 0, 8, 0)
+
+[node name="BuildingWall_2m" parent="ArcadeBuilding4" unique_id=803180190 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 3.5, 0, -1.5)
+
+[node name="BuildingWall_2m4" parent="ArcadeBuilding4" unique_id=2123672261 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -3.5, 0, -1.5)
+
+[node name="BuildingWall_2m5" parent="ArcadeBuilding4" unique_id=1114512876 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -6.5, 0, -4.5)
+
+[node name="BuildingWall_2m6" parent="ArcadeBuilding4" unique_id=1028785742 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -9.5, 0, -7.5)
+
+[node name="BuildingWall_2m2" parent="ArcadeBuilding4" unique_id=1638935770 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 6.5, 0, -4.5)
+
+[node name="BuildingWall_2m3" parent="ArcadeBuilding4" unique_id=572625379 instance=ExtResource("5_n2p7l")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 9.5, 0, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom" parent="ArcadeBuilding4" unique_id=1256293235 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom3" parent="ArcadeBuilding4" unique_id=758520596 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom4" parent="ArcadeBuilding4" unique_id=268977762 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom5" parent="ArcadeBuilding4" unique_id=1306402155 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 4, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom6" parent="ArcadeBuilding4" unique_id=550049208 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 4, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom7" parent="ArcadeBuilding4" unique_id=1348718799 instance=ExtResource("12_lrk4t")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 4, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom2" parent="ArcadeBuilding4" unique_id=643660394 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom8" parent="ArcadeBuilding4" unique_id=716739382 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom9" parent="ArcadeBuilding4" unique_id=1517017502 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.70710677, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.70710677, -9.5, 8, -7.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom10" parent="ArcadeBuilding4" unique_id=1881640711 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 3.5, 8, -1.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom11" parent="ArcadeBuilding4" unique_id=1270454177 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 6.5, 8, -4.5)
+
+[node name="BuildingWall_2m_LargeWindow_Bottom12" parent="ArcadeBuilding4" unique_id=570128032 instance=ExtResource("13_6feye")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 9.5, 8, -7.5)
+
+[node name="BuildingWall_2m7" parent="ArcadeBuilding4" unique_id=1763498841 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 9.5, 0, -10.5)
+
+[node name="BuildingWall_2m8" parent="ArcadeBuilding4" unique_id=1254182123 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 6.5, 0, -13.5)
+
+[node name="BuildingWall_2m9" parent="ArcadeBuilding4" unique_id=39993384 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-0.70710677, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, -0.70710677, 3.5, 0, -16.5)
+
+[node name="BuildingWall_2m10" parent="ArcadeBuilding4" unique_id=347043574 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -3.5, 0, -16.5)
+
+[node name="BuildingWall_2m13" parent="ArcadeBuilding4" unique_id=1266319477 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, -18)
+
+[node name="BuildingWall_2m11" parent="ArcadeBuilding4" unique_id=530378802 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -6.5, 0, -13.5)
+
+[node name="BuildingWall_2m12" parent="ArcadeBuilding4" unique_id=147500293 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, -9.5, 0, -10.5)
 
 [node name="Player" parent="." unique_id=37705661 instance=ExtResource("2_k1whg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.79734)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, -13.44236)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1501566627]
+transform = Transform3D(-0.70710677, 0.5, -0.50000006, 0, 0.7071068, 0.70710677, 0.7071068, 0.49999997, -0.5, 0, 2, -15)
+light_color = Color(0.3373002, 0.21254951, 1, 1)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=723348381]
 environment = SubResource("Environment_k1whg")
-
-[node name="BallerArcade" parent="." unique_id=1615240521 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3977485, 0, -11.107176)
-arcadeSubviewport = NodePath("Screen/BallerGame")
-
-[node name="Screen" parent="BallerArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_wytah")
-
-[node name="BallerGame" parent="BallerArcade/Screen" index="0" unique_id=1868850384 instance=ExtResource("4_5qidj")]
-
-[node name="BluechArcade" parent="." unique_id=1591529630 instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.629334, 0, -11.107176)
-gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
-
-[node name="Label3D" parent="BluechArcade/Box" parent_id_path=PackedInt32Array(1591529630, 1591399288) index="2" unique_id=1377765148]
-text = "Bulech"
-
-[node name="Screen" parent="BluechArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_dvvke")
-
-[node name="PayoutArcade" parent="." unique_id=1844994167 instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.583403, 0, -11.107176)
-gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
-
-[node name="Label3D" parent="PayoutArcade/Box" parent_id_path=PackedInt32Array(1844994167, 1591399288) index="2" unique_id=1377765148]
-text = "Payout"
-
-[node name="Screen" parent="PayoutArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_b102q")
-
-[node name="KiteSliderArcade" parent="." unique_id=1065503730 instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8357055, 0, -11.107176)
-
-[node name="Label3D" parent="KiteSliderArcade/Box" parent_id_path=PackedInt32Array(1065503730, 1591399288) index="2" unique_id=1377765148]
-text = "Kite Slider"
-
-[node name="Screen" parent="KiteSliderArcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_0tdxp")
-
-[node name="GTA67Arcade" parent="." unique_id=1122663069 instance=ExtResource("3_ugu88")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7687134, 0, -11.107176)
-
-[node name="Label3D" parent="GTA67Arcade/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
-text = "GTA 6.7"
-
-[node name="Screen" parent="GTA67Arcade" index="8" unique_id=14534935]
-mesh = SubResource("QuadMesh_khjn2")
 
 [node name="Control" type="Control" parent="." unique_id=789562620 node_paths=PackedStringArray("quoteLabel", "authorLabel", "pressKeyToContinueLabel")]
 layout_mode = 3
@@ -203,7 +1040,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("5_hlxrk")
-quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l")])
+quotesData = Array[ExtResource("6_wytah")]([SubResource("Resource_wytah"), SubResource("Resource_b102q"), SubResource("Resource_06ef1"), SubResource("Resource_dpbhl"), SubResource("Resource_n2p7l"), SubResource("Resource_yt7c5")])
 quoteLabel = NodePath("QuoteLabel")
 authorLabel = NodePath("RichTextLabel")
 pressKeyToContinueLabel = NodePath("QuoteLabel2")
@@ -263,8 +1100,674 @@ text = "PRESS ANY KEY TO CONTINUE"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[editable path="BallerArcade"]
-[editable path="BluechArcade"]
-[editable path="PayoutArcade"]
-[editable path="KiteSliderArcade"]
-[editable path="GTA67Arcade"]
+[node name="ArcadeMachines" type="StaticBody3D" parent="." unique_id=2102943653]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, 9)
+
+[node name="BallerArcade" parent="ArcadeMachines" unique_id=1615240521 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1, -3)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_tgfwc")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade/Screen" index="0" unique_id=1868850384 instance=ExtResource("4_5qidj")]
+
+[node name="BallerArcade2" parent="ArcadeMachines" unique_id=1844994167 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2, 1, -5)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade2" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_mp1t7")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade2/Screen" index="0" unique_id=14356685 instance=ExtResource("4_5qidj")]
+
+[node name="BluechArcade" parent="ArcadeMachines" unique_id=1591529630 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, -3)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade/Box" parent_id_path=PackedInt32Array(1591529630, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_ts8ld")
+
+[node name="BluechArcade2" parent="ArcadeMachines" unique_id=1043869423 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1, 1, -5)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade2/Box" parent_id_path=PackedInt32Array(1043869423, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade2" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_pftod")
+
+[node name="PayoutArcade" parent="ArcadeMachines" unique_id=1085666715 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -3)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade/Box" parent_id_path=PackedInt32Array(1085666715, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_kgbwo")
+
+[node name="PayoutArcade2" parent="ArcadeMachines" unique_id=1046765316 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, -5)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade2/Box" parent_id_path=PackedInt32Array(1046765316, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade2" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_pso8a")
+
+[node name="KiteSliderArcade" parent="ArcadeMachines" unique_id=1065503730 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, -3)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade/Box" parent_id_path=PackedInt32Array(1065503730, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_fkq0u")
+
+[node name="KiteSliderArcade2" parent="ArcadeMachines" unique_id=28727367 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1, 1, -5)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade2/Box" parent_id_path=PackedInt32Array(28727367, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade2" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_q0red")
+
+[node name="GTA67Arcade" parent="ArcadeMachines" unique_id=1122663069 instance=ExtResource("3_ugu88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, -3)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade/Box" parent_id_path=PackedInt32Array(1122663069, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_bsrxy")
+
+[node name="BallerArcade7" parent="ArcadeMachines" unique_id=1297011651 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -9.414213, 1, 0.41421318)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade7" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_3gqpn")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade7/Screen" index="0" unique_id=1904384080 instance=ExtResource("4_5qidj")]
+
+[node name="BluechArcade7" parent="ArcadeMachines" unique_id=1021214980 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -8.707107, 1, -0.2928934)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade7/Box" parent_id_path=PackedInt32Array(1021214980, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade7" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_yggnt")
+
+[node name="PayoutArcade7" parent="ArcadeMachines" unique_id=1951134226 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -8, 1, -1)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade7/Box" parent_id_path=PackedInt32Array(1951134226, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade7" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_u0ixf")
+
+[node name="KiteSliderArcade7" parent="ArcadeMachines" unique_id=2134371296 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -7.2928934, 1, -1.7071066)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade7/Box" parent_id_path=PackedInt32Array(2134371296, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade7" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_vu5jx")
+
+[node name="GTA67Arcade7" parent="ArcadeMachines" unique_id=978719956 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -6.5857863, 1, -2.4142132)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade7/Box" parent_id_path=PackedInt32Array(978719956, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade7" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_n86te")
+
+[node name="BallerArcade8" parent="ArcadeMachines" unique_id=1574039950 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 6.585787, 1, -2.4142132)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade8" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_qplnv")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade8/Screen" index="0" unique_id=248605073 instance=ExtResource("4_5qidj")]
+
+[node name="BluechArcade8" parent="ArcadeMachines" unique_id=1670392591 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 7.2928934, 1, -1.7071066)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade8/Box" parent_id_path=PackedInt32Array(1670392591, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade8" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_053iy")
+
+[node name="PayoutArcade8" parent="ArcadeMachines" unique_id=2098088175 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 8, 1, -1)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade8/Box" parent_id_path=PackedInt32Array(2098088175, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade8" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_vbshr")
+
+[node name="KiteSliderArcade8" parent="ArcadeMachines" unique_id=1406161859 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 8.707107, 1, -0.2928934)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade8/Box" parent_id_path=PackedInt32Array(1406161859, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade8" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_qn0u3")
+
+[node name="GTA67Arcade8" parent="ArcadeMachines" unique_id=1828802799 instance=ExtResource("3_ugu88")]
+transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, 9.414213, 1, 0.41421413)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade8/Box" parent_id_path=PackedInt32Array(1828802799, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade8" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_u43my")
+
+[node name="GTA67Arcade2" parent="ArcadeMachines" unique_id=499664465 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2, 1, -5)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade2/Box" parent_id_path=PackedInt32Array(499664465, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade2" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_rru2r")
+
+[node name="BallerArcade3" parent="ArcadeMachines" unique_id=90607378 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 0)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade3" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_5xue8")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade3/Screen" index="0" unique_id=1096710023 instance=ExtResource("4_5qidj")]
+
+[node name="BallerArcade4" parent="ArcadeMachines" unique_id=1513903766 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 4)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade4" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_ut8lf")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade4/Screen" index="0" unique_id=1920172780 instance=ExtResource("4_5qidj")]
+
+[node name="BluechArcade3" parent="ArcadeMachines" unique_id=216620151 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 1)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade3/Box" parent_id_path=PackedInt32Array(216620151, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade3" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_gwdoc")
+
+[node name="BluechArcade4" parent="ArcadeMachines" unique_id=1750576455 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 3)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade4/Box" parent_id_path=PackedInt32Array(1750576455, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade4" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_voymd")
+
+[node name="PayoutArcade3" parent="ArcadeMachines" unique_id=160429950 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 2)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade3/Box" parent_id_path=PackedInt32Array(160429950, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade3" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_n7w6k")
+
+[node name="PayoutArcade4" parent="ArcadeMachines/PayoutArcade3" unique_id=1960164595 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -2)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade3/PayoutArcade4/Box" parent_id_path=PackedInt32Array(1960164595, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade3/PayoutArcade4" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_033n4")
+
+[node name="KiteSliderArcade3" parent="ArcadeMachines" unique_id=2143325894 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 3)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade3/Box" parent_id_path=PackedInt32Array(2143325894, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade3" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_rujvm")
+
+[node name="KiteSliderArcade4" parent="ArcadeMachines" unique_id=1950610115 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 1)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade4/Box" parent_id_path=PackedInt32Array(1950610115, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade4" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_wxpa3")
+
+[node name="GTA67Arcade3" parent="ArcadeMachines" unique_id=478895337 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5, 1, 4)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade3/Box" parent_id_path=PackedInt32Array(478895337, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade3" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_c887a")
+
+[node name="GTA67Arcade4" parent="ArcadeMachines" unique_id=1902653385 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5, 1, 0)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade4/Box" parent_id_path=PackedInt32Array(1902653385, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade4" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_fpuch")
+
+[node name="BallerArcade5" parent="ArcadeMachines" unique_id=1856250633 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 0)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade5" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_5b287")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade5/Screen" index="0" unique_id=1059793263 instance=ExtResource("4_5qidj")]
+
+[node name="BallerArcade6" parent="ArcadeMachines" unique_id=584867551 node_paths=PackedStringArray("arcadeSubviewport") instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 4)
+arcadeSubviewport = NodePath("Screen/BallerGame")
+
+[node name="Screen" parent="ArcadeMachines/BallerArcade6" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_32var")
+
+[node name="BallerGame" parent="ArcadeMachines/BallerArcade6/Screen" index="0" unique_id=1413737421 instance=ExtResource("4_5qidj")]
+
+[node name="BluechArcade5" parent="ArcadeMachines" unique_id=1815326245 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 1)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade5/Box" parent_id_path=PackedInt32Array(1815326245, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade5" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_evsc3")
+
+[node name="BluechArcade6" parent="ArcadeMachines" unique_id=1595371565 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 3)
+gameLink = "https://store.steampowered.com/app/4765130/Bullet_Waste_The_Wastewalker/"
+
+[node name="Label3D" parent="ArcadeMachines/BluechArcade6/Box" parent_id_path=PackedInt32Array(1595371565, 1591399288) index="2" unique_id=1377765148]
+text = "Bulech"
+
+[node name="Screen" parent="ArcadeMachines/BluechArcade6" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_q4tlo")
+
+[node name="PayoutArcade5" parent="ArcadeMachines" unique_id=501785920 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 2)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade5/Box" parent_id_path=PackedInt32Array(501785920, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade5" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_b43h2")
+
+[node name="PayoutArcade6" parent="ArcadeMachines" unique_id=1042782905 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 2)
+gameLink = "https://store.steampowered.com/app/3551680/Payout_Shop_Simulator/"
+
+[node name="Label3D" parent="ArcadeMachines/PayoutArcade6/Box" parent_id_path=PackedInt32Array(1042782905, 1591399288) index="2" unique_id=1377765148]
+text = "Payout"
+
+[node name="Screen" parent="ArcadeMachines/PayoutArcade6" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_yv0ww")
+
+[node name="KiteSliderArcade5" parent="ArcadeMachines" unique_id=120158228 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 3)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade5/Box" parent_id_path=PackedInt32Array(120158228, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade5" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_2t1um")
+
+[node name="KiteSliderArcade6" parent="ArcadeMachines" unique_id=1488413640 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 1)
+
+[node name="Label3D" parent="ArcadeMachines/KiteSliderArcade6/Box" parent_id_path=PackedInt32Array(1488413640, 1591399288) index="2" unique_id=1377765148]
+text = "Kite Slider"
+
+[node name="Screen" parent="ArcadeMachines/KiteSliderArcade6" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_4cq0a")
+
+[node name="GTA67Arcade5" parent="ArcadeMachines" unique_id=1426786247 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.5, 1, 4)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade5/Box" parent_id_path=PackedInt32Array(1426786247, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade5" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_bwfy0")
+
+[node name="GTA67Arcade6" parent="ArcadeMachines" unique_id=1789417713 instance=ExtResource("3_ugu88")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5, 1, 0)
+
+[node name="Label3D" parent="ArcadeMachines/GTA67Arcade6/Box" parent_id_path=PackedInt32Array(1789417713, 1591399288) index="2" unique_id=1377765148]
+text = "GTA 6.7"
+
+[node name="Screen" parent="ArcadeMachines/GTA67Arcade6" index="8" unique_id=14534935]
+mesh = SubResource("QuadMesh_x46nr")
+
+[node name="Sidewalk" type="StaticBody3D" parent="." unique_id=1990940162]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Road1" type="MeshInstance3D" parent="Sidewalk" unique_id=1236682497]
+transform = Transform3D(12.7279215, 0, -12.7279215, 0, 1, 0, 12.7279215, 0, 12.7279215, 0, 0.5, -7)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road2" type="MeshInstance3D" parent="Sidewalk" unique_id=1538266828]
+transform = Transform3D(12.5865, 0, -1.4142135, 0, 1, 0, 12.5865, 0, 1.4142135, -7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road3" type="MeshInstance3D" parent="Sidewalk" unique_id=43265720]
+transform = Transform3D(12.586499, 0, 1.4142137, 0, 1, 0, -12.586501, 0, 1.4142134, 7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road4" type="MeshInstance3D" parent="Sidewalk" unique_id=2655400]
+transform = Transform3D(2.8, 0, 3.1789145e-07, 0, 1, 0, -4.4504802e-07, 0, 2, 0, 0.5, 6)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Collision1" type="CollisionShape3D" parent="Sidewalk" unique_id=1602491519]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0, 0.5, -7)
+shape = SubResource("BoxShape3D_e886d")
+
+[node name="Collision2" type="CollisionShape3D" parent="Sidewalk" unique_id=1504957531]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -7.0349154, 0.5, -0.034915734)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision3" type="CollisionShape3D" parent="Sidewalk" unique_id=147639684]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, 7.035, 0.5, -0.035)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision4" type="CollisionShape3D" parent="Sidewalk" unique_id=1084532068]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0.5, 6)
+shape = SubResource("BoxShape3D_1r8y1")
+
+[node name="Sidewalk3" type="StaticBody3D" parent="." unique_id=1340162460]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15, 0, -15)
+
+[node name="Road1" type="MeshInstance3D" parent="Sidewalk3" unique_id=1298728182]
+transform = Transform3D(12.7279215, 0, -12.7279215, 0, 1, 0, 12.7279215, 0, 12.7279215, 0, 0.5, -7)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road2" type="MeshInstance3D" parent="Sidewalk3" unique_id=1634336415]
+transform = Transform3D(12.5865, 0, -1.4142135, 0, 1, 0, 12.5865, 0, 1.4142135, -7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road3" type="MeshInstance3D" parent="Sidewalk3" unique_id=921053884]
+transform = Transform3D(12.586499, 0, 1.4142137, 0, 1, 0, -12.586501, 0, 1.4142134, 7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road4" type="MeshInstance3D" parent="Sidewalk3" unique_id=1186856436]
+transform = Transform3D(2.8, 0, 3.1789145e-07, 0, 1, 0, -4.4504802e-07, 0, 2, 0, 0.5, 6)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Collision1" type="CollisionShape3D" parent="Sidewalk3" unique_id=632748477]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0, 0.5, -7)
+shape = SubResource("BoxShape3D_e886d")
+
+[node name="Collision2" type="CollisionShape3D" parent="Sidewalk3" unique_id=38624805]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -7.0349154, 0.5, -0.034915734)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision3" type="CollisionShape3D" parent="Sidewalk3" unique_id=1128233086]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, 7.035, 0.5, -0.035)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision4" type="CollisionShape3D" parent="Sidewalk3" unique_id=1591060011]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0.5, 6)
+shape = SubResource("BoxShape3D_1r8y1")
+
+[node name="Sidewalk4" type="StaticBody3D" parent="." unique_id=1168457037]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 15, 0, -15)
+
+[node name="Road1" type="MeshInstance3D" parent="Sidewalk4" unique_id=808423009]
+transform = Transform3D(12.7279215, 0, -12.7279215, 0, 1, 0, 12.7279215, 0, 12.7279215, 0, 0.5, -7)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road2" type="MeshInstance3D" parent="Sidewalk4" unique_id=1738193602]
+transform = Transform3D(12.5865, 0, -1.4142135, 0, 1, 0, 12.5865, 0, 1.4142135, -7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road3" type="MeshInstance3D" parent="Sidewalk4" unique_id=1709449577]
+transform = Transform3D(12.586499, 0, 1.4142137, 0, 1, 0, -12.586501, 0, 1.4142134, 7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road4" type="MeshInstance3D" parent="Sidewalk4" unique_id=1232857165]
+transform = Transform3D(2.8, 0, 3.1789145e-07, 0, 1, 0, -4.4504802e-07, 0, 2, 0, 0.5, 6)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Collision1" type="CollisionShape3D" parent="Sidewalk4" unique_id=1895315627]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0, 0.5, -7)
+shape = SubResource("BoxShape3D_e886d")
+
+[node name="Collision2" type="CollisionShape3D" parent="Sidewalk4" unique_id=1918406400]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -7.0349154, 0.5, -0.034915734)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision3" type="CollisionShape3D" parent="Sidewalk4" unique_id=659581379]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, 7.035, 0.5, -0.035)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision4" type="CollisionShape3D" parent="Sidewalk4" unique_id=1356329300]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0.5, 6)
+shape = SubResource("BoxShape3D_1r8y1")
+
+[node name="Sidewalk2" type="StaticBody3D" parent="." unique_id=681501130]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, -30)
+
+[node name="Road1" type="MeshInstance3D" parent="Sidewalk2" unique_id=1367540283]
+transform = Transform3D(12.7279215, 0, -12.7279215, 0, 1, 0, 12.7279215, 0, 12.7279215, 0, 0.5, -7)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road2" type="MeshInstance3D" parent="Sidewalk2" unique_id=2022317721]
+transform = Transform3D(12.5865, 0, -1.4142135, 0, 1, 0, 12.5865, 0, 1.4142135, -7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road3" type="MeshInstance3D" parent="Sidewalk2" unique_id=735264637]
+transform = Transform3D(12.586499, 0, 1.4142137, 0, 1, 0, -12.586501, 0, 1.4142134, 7, 0.5, 0)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Road4" type="MeshInstance3D" parent="Sidewalk2" unique_id=1185841543]
+transform = Transform3D(2.8, 0, 3.1789145e-07, 0, 1, 0, -4.4504802e-07, 0, 2, 0, 0.5, 6)
+material_override = ExtResource("16_12jfq")
+mesh = SubResource("BoxMesh_3ffgu")
+
+[node name="Collision1" type="CollisionShape3D" parent="Sidewalk2" unique_id=658105744]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 0, 0.5, -7)
+shape = SubResource("BoxShape3D_e886d")
+
+[node name="Collision2" type="CollisionShape3D" parent="Sidewalk2" unique_id=1086023112]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -7.0349154, 0.5, -0.034915734)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision3" type="CollisionShape3D" parent="Sidewalk2" unique_id=1065241056]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, 7.035, 0.5, -0.035)
+shape = SubResource("BoxShape3D_827co")
+
+[node name="Collision4" type="CollisionShape3D" parent="Sidewalk2" unique_id=863644558]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0.5, 6)
+shape = SubResource("BoxShape3D_1r8y1")
+
+[node name="BuildingWall_2m" parent="." unique_id=629701453 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 1, -15)
+
+[node name="BuildingWall_2m2" parent="." unique_id=281256960 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15, 1, -15)
+
+[node name="BuildingWall_2m3" parent="." unique_id=1060485954 instance=ExtResource("4_dpbhl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -30)
+
+[node name="Street_Lamp" parent="." unique_id=2052376732 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1, -3)
+
+[node name="Street_Lamp2" parent="." unique_id=1507091453 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1, -3)
+
+[node name="Street_Lamp3" parent="." unique_id=744928173 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1, -27)
+
+[node name="Street_Lamp4" parent="." unique_id=669011643 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1, -27)
+
+[node name="Street_Lamp5" parent="." unique_id=251747477 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1, -20)
+
+[node name="Street_Lamp6" parent="." unique_id=796218047 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1, -10)
+
+[node name="Street_Lamp7" parent="." unique_id=1677723363 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1, -10)
+
+[node name="Street_Lamp8" parent="." unique_id=682914980 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1, -20)
+
+[node name="Street_Lamp9" parent="." unique_id=184787253 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 1, -28)
+
+[node name="Street_Lamp14" parent="." unique_id=1338088938 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 1, -2)
+
+[node name="Street_Lamp15" parent="." unique_id=683709385 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 1, -2)
+
+[node name="Street_Lamp16" parent="." unique_id=1921388941 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 1, -28)
+
+[node name="Street_Lamp10" parent="." unique_id=2102950393 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 1, -35)
+
+[node name="Street_Lamp11" parent="." unique_id=1501257754 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 1, -35)
+
+[node name="Street_Lamp12" parent="." unique_id=907247395 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 1, 5)
+
+[node name="Street_Lamp13" parent="." unique_id=1049442373 instance=ExtResource("19_1r8y1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 1, 5)
+
+[node name="Building_Addon_Banner_Pink" parent="." unique_id=2001931015 instance=ExtResource("20_cmwhy")]
+transform = Transform3D(-0.70710665, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710665, -18, 5, -20)
+
+[node name="Building_Addon_Banner_Pink2" parent="." unique_id=991975243 instance=ExtResource("20_cmwhy")]
+transform = Transform3D(0.7071067, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, 0.7071067, 21, 7, -7)
+
+[node name="Building_Addon_Banner_Pink3" parent="." unique_id=1784788829 instance=ExtResource("21_yt7c5")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, 5, 5, -33)
+
+[node name="Building_Addon_Banner_Pink4" parent="." unique_id=1346822413 instance=ExtResource("21_yt7c5")]
+transform = Transform3D(0.7071066, 0, 0.7071068, 0, 1, 0, -0.7071068, 0, 0.7071066, -21, 8, -7)
+
+[node name="SnowParticles" type="GPUParticles3D" parent="." unique_id=2057006199]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 15, -15)
+amount = 10000
+lifetime = 5.0
+preprocess = 5.0
+collision_base_size = 0.1
+transform_align = 1
+transform_align_channel_filter = 1
+process_material = SubResource("ParticleProcessMaterial_yt7c5")
+draw_pass_1 = SubResource("QuadMesh_0ql52")
+draw_skin = SubResource("Skin_7d13l")
+
+[node name="Street_ChristmasLights" parent="." unique_id=1637236697 instance=ExtResource("23_dod1m")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 9, 1, -31)
+
+[node name="Street_ChristmasLights2" parent="." unique_id=379631733 instance=ExtResource("23_dod1m")]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, -9, 1, -31)
+
+[node name="Street_ChristmasLights3" parent="." unique_id=630666765 instance=ExtResource("23_dod1m")]
+transform = Transform3D(0.7071069, 0, -0.70710665, 0, 1, 0, 0.70710665, 0, 0.7071069, -16, 1, -24)
+
+[node name="Street_ChristmasLights4" parent="." unique_id=527293476 instance=ExtResource("23_dod1m")]
+transform = Transform3D(-0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, -0.7071067, -9, 1, 1)
+
+[node name="Street_ChristmasLights5" parent="." unique_id=919395223 instance=ExtResource("23_dod1m")]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 16, 1, -6)
+
+[editable path="ArcadeMachines/BallerArcade"]
+[editable path="ArcadeMachines/BallerArcade2"]
+[editable path="ArcadeMachines/BluechArcade"]
+[editable path="ArcadeMachines/BluechArcade2"]
+[editable path="ArcadeMachines/PayoutArcade"]
+[editable path="ArcadeMachines/PayoutArcade2"]
+[editable path="ArcadeMachines/KiteSliderArcade"]
+[editable path="ArcadeMachines/KiteSliderArcade2"]
+[editable path="ArcadeMachines/GTA67Arcade"]
+[editable path="ArcadeMachines/BallerArcade7"]
+[editable path="ArcadeMachines/BluechArcade7"]
+[editable path="ArcadeMachines/PayoutArcade7"]
+[editable path="ArcadeMachines/KiteSliderArcade7"]
+[editable path="ArcadeMachines/GTA67Arcade7"]
+[editable path="ArcadeMachines/BallerArcade8"]
+[editable path="ArcadeMachines/BluechArcade8"]
+[editable path="ArcadeMachines/PayoutArcade8"]
+[editable path="ArcadeMachines/KiteSliderArcade8"]
+[editable path="ArcadeMachines/GTA67Arcade8"]
+[editable path="ArcadeMachines/GTA67Arcade2"]
+[editable path="ArcadeMachines/BallerArcade3"]
+[editable path="ArcadeMachines/BallerArcade4"]
+[editable path="ArcadeMachines/BluechArcade3"]
+[editable path="ArcadeMachines/BluechArcade4"]
+[editable path="ArcadeMachines/PayoutArcade3"]
+[editable path="ArcadeMachines/PayoutArcade3/PayoutArcade4"]
+[editable path="ArcadeMachines/KiteSliderArcade3"]
+[editable path="ArcadeMachines/KiteSliderArcade4"]
+[editable path="ArcadeMachines/GTA67Arcade3"]
+[editable path="ArcadeMachines/GTA67Arcade4"]
+[editable path="ArcadeMachines/BallerArcade5"]
+[editable path="ArcadeMachines/BallerArcade6"]
+[editable path="ArcadeMachines/BluechArcade5"]
+[editable path="ArcadeMachines/BluechArcade6"]
+[editable path="ArcadeMachines/PayoutArcade5"]
+[editable path="ArcadeMachines/PayoutArcade6"]
+[editable path="ArcadeMachines/KiteSliderArcade5"]
+[editable path="ArcadeMachines/KiteSliderArcade6"]
+[editable path="ArcadeMachines/GTA67Arcade5"]
+[editable path="ArcadeMachines/GTA67Arcade6"]

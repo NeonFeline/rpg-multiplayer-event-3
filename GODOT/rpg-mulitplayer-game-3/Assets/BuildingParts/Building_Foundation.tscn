@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b672c7iy4snmh"]
+
+[ext_resource type="Material" uid="uid://bnvgl515rqxf2" path="res://Assets/BuildingMaterials/building_brown_wall.tres" id="1_fklmf"]
+[ext_resource type="PackedScene" uid="uid://cum6jr0vehl44" path="res://Assets/BuildingParts/Building_Front_Stairs.tscn" id="2_ohtlv"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_lrk4t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yhv6d"]
+
+[node name="Building_Foundation" type="StaticBody3D" unique_id=242096239]
+
+[node name="Mesh_1" type="MeshInstance3D" parent="." unique_id=861667432]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 19, 0, 0.5, -9)
+material_override = ExtResource("1_fklmf")
+mesh = SubResource("BoxMesh_lrk4t")
+
+[node name="Mesh_2" type="MeshInstance3D" parent="." unique_id=1019875988]
+transform = Transform3D(9.333809, 0, -9.333809, 0, 1, 0, 9.333809, 0, 9.333809, -2, 0.5, -9)
+material_override = ExtResource("1_fklmf")
+mesh = SubResource("BoxMesh_lrk4t")
+
+[node name="Mesh_3" type="MeshInstance3D" parent="." unique_id=10442225]
+transform = Transform3D(9.333809, 0, -9.333809, 0, 1, 0, 9.333809, 0, 9.333809, 2, 0.5, -9)
+material_override = ExtResource("1_fklmf")
+mesh = SubResource("BoxMesh_lrk4t")
+
+[node name="Collision_1" type="CollisionShape3D" parent="." unique_id=1510646774]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 19, 0, 0.5, -9)
+shape = SubResource("BoxShape3D_yhv6d")
+
+[node name="Collision_2" type="CollisionShape3D" parent="." unique_id=1222341328]
+transform = Transform3D(9.333809, 0, -9.333809, 0, 1, 0, 9.333809, 0, 9.333809, -2, 0.5, -9)
+shape = SubResource("BoxShape3D_yhv6d")
+
+[node name="Collision_3" type="CollisionShape3D" parent="." unique_id=1281883446]
+transform = Transform3D(9.333809, 0, -9.333809, 0, 1, 0, 9.333809, 0, 9.333809, 2, 0.5, -9)
+shape = SubResource("BoxShape3D_yhv6d")
+
+[node name="Building_FrontStairs" parent="." unique_id=1822759239 instance=ExtResource("2_ohtlv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5)

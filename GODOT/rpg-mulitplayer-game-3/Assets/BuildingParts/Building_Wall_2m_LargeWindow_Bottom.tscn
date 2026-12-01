@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://lroviu2e1hce"]
+
+[ext_resource type="PackedScene" uid="uid://7m4hjrclllon" path="res://Assets/BuildingParts/Building_Wall_2m.tscn" id="1_0m4tr"]
+[ext_resource type="Material" uid="uid://cjew3xmbfaqr0" path="res://Assets/BuildingMaterials/building_green_glass.tres" id="2_2rvb5"]
+[ext_resource type="Material" uid="uid://c68ujp6vvfrf3" path="res://Assets/BuildingMaterials/building_grey_metal.tres" id="3_bgunn"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dvvke"]
+
+[node name="Building_Wall_2m_LargeWindow_Bottom" type="StaticBody3D" unique_id=168186810]
+
+[node name="BuildingWall_2m" parent="." unique_id=305381274 instance=ExtResource("1_0m4tr")]
+
+[node name="Window" type="MeshInstance3D" parent="." unique_id=281902377]
+transform = Transform3D(2, 0, 0, 0, 3, 0, 0, 0, 0.21, 0, 2.5, 0)
+material_override = ExtResource("2_2rvb5")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="Window_LeftFrame" type="MeshInstance3D" parent="." unique_id=1277290785]
+transform = Transform3D(0.1, 0, 0, 0, 3, 0, 0, 0, 0.25, -1, 2.5, 0)
+material_override = ExtResource("3_bgunn")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="Window_RightFrame" type="MeshInstance3D" parent="." unique_id=340138376]
+transform = Transform3D(0.1, 0, 0, 0, 3, 0, 0, 0, 0.25, 1, 2.5, 0)
+material_override = ExtResource("3_bgunn")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="Window_HorizontalFrame_1" type="MeshInstance3D" parent="." unique_id=1420667255]
+transform = Transform3D(2, 0, 0, 0, 0.1, 0, 0, 0, 0.25, 0, 1, 0)
+material_override = ExtResource("3_bgunn")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="Window_HorizontalFrame_2" type="MeshInstance3D" parent="." unique_id=80224323]
+transform = Transform3D(2, 0, 0, 0, 0.1, 0, 0, 0, 0.25, 0, 2, 0)
+material_override = ExtResource("3_bgunn")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="Window_HorizontalFrame_3" type="MeshInstance3D" parent="." unique_id=1676418132]
+transform = Transform3D(2, 0, 0, 0, 0.1, 0, 0, 0, 0.25, 0, 3, 0)
+material_override = ExtResource("3_bgunn")
+mesh = SubResource("BoxMesh_dvvke")
+
+[node name="Window_HorizontalFrame_4" type="MeshInstance3D" parent="." unique_id=315656730]
+transform = Transform3D(2, 0, 0, 0, 0.1, 0, 0, 0, 0.25, 0, 4, 0)
+material_override = ExtResource("3_bgunn")
+mesh = SubResource("BoxMesh_dvvke")
