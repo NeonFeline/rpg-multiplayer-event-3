@@ -1,6 +1,8 @@
 class_name Player
 extends CharacterBody3D
 
+const TOKEN_HUD_SCENE: PackedScene = preload("res://UI/token_hud.tscn")
+
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var gravity:Vector3 = Vector3(0,-12,0)
@@ -14,11 +16,20 @@ var SENSITIVITY:float = 1
 @export var interactRaycast: RayCast3D
 @export var interactLabel: Label
 
+var _snow_click_requested: bool = false
+
 func _ready() -> void:
+	add_child(TOKEN_HUD_SCENE.instantiate())
+	interactRaycast.collide_with_areas = true
+	interactRaycast.add_exception(self)
+	interactLabel.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	interactLabel.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 # obracanie kamery
 func _unhandled_input(event):
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and _can_clean_snow():
+		_snow_click_requested = true
 	if event is InputEventMouseMotion:
 		head.rotate_y(-event.relative.x * SENSITIVITY * 0.01)
 		cameraHolder.rotate_x(-event.relative.y * SENSITIVITY * 0.01)
@@ -59,15 +70,28 @@ func move(delta: float):
 
 func checkInteracting(delta: float):
 	var alpha: = 0.0
-	var interactCollider := interactRaycast.get_collider() as Arcade
-	if interactCollider != null:
-		alpha = 1.0
-		if Input.is_action_just_pressed("interact"):
-			interactCollider.startArcade(self)
+	var requested_click := _snow_click_requested
+	_snow_click_requested = false
+	interactRaycast.force_raycast_update()
+	var interactCollider := interactRaycast.get_collider()
+	if interactCollider is Arcade:
+		interactLabel.text = interactCollider.getInteractionText()
+		if not interactLabel.text.is_empty():
+			alpha = 1.0
+		if Input.is_action_just_pressed("interact") and interactCollider.startArcade(self):
 			interactLabel.modulate = Color(1, 1, 1, 0)
 			alpha = 0.0
+	elif interactCollider is SnowPile:
+		if requested_click and _can_clean_snow():
+			interactCollider.clear_snow()
+		interactLabel.text = interactCollider.getInteractionText()
+		if not interactLabel.text.is_empty():
+			alpha = 1.0
 	
 	interactLabel.modulate = Color(1, 1, 1, move_toward(
 		interactLabel.modulate.a,
 		alpha,
 		delta / 0.2))
+
+func _can_clean_snow() -> bool:
+	return Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
