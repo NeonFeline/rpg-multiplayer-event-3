@@ -7,23 +7,47 @@ extends StaticBody3D
 @export var lookAtAnimationDuration: float
 @export var gameLink: String
 
+@export_group("Tokens")
+@export_range(0, 1000000, 1) var tokenCost: int = 1
+
 var player: Player = null
 var lastMousePos := Vector2.ZERO
 
 var cameraTween: Tween = null
 
-func startArcade(player: Player):
-	if(arcadeSubviewport == null):
-		if (!gameLink.is_empty()):
-			OS.shell_open(gameLink)
-		return
-		
+func startArcade(new_player: Player) -> bool:
+	if player != null or new_player == null:
+		return false
+	if arcadeSubviewport == null:
+		if gameLink.is_empty() or not TokenManager.try_spend_tokens(tokenCost):
+			return false
+		if OS.shell_open(gameLink) != OK:
+			TokenManager.add_tokens(tokenCost)
+			return false
+		return true
+	if cameraPosition == null or screenQuad == null or new_player.camera == null:
+		return false
+	if not TokenManager.try_spend_tokens(tokenCost):
+		return false
+	player = new_player
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	player.process_mode = Node.PROCESS_MODE_DISABLED
 	tweenCamera(player.camera, true)
-	self.player = player
+	return true
+
+func getInteractionText() -> String:
+	if arcadeSubviewport == null and gameLink.is_empty():
+		return ""
+	if tokenCost == 0:
+		return "[E] Play (free)"
+	if not TokenManager.can_afford(tokenCost):
+		return "Not enough tokens (%d required)" % tokenCost
+	var token_word := "token" if tokenCost == 1 else "tokens"
+	return "[E] Play (%d %s)" % [tokenCost, token_word]
 
 func stopArcade():
+	if player == null:
+		return
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	player.process_mode = Node.PROCESS_MODE_INHERIT
 	tweenCamera(player.camera, false)

@@ -15,6 +15,10 @@ run/main_scene="uid://dvphbgg5t05jd"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+TokenManager="*uid://cuajcsxj3vqn"
+
 [input]
 
 right={
